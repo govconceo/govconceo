@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://govconceo.org/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/about.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/feed.xml</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-10-11-buy-american-thresholds.html</loc>
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-10-29-post-quantum-2030-readiness.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-10-30-fascsa-orders-explained.html</loc>
@@ -102,15 +102,15 @@
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-07-rfo-part-by-part-tracker.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-ai-procurement-rules.html</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-cmmc-phase-2-suspended.html</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-far-overhaul-formal-rulemaking.html</loc>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-fy2027-continuing-resolution.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-how-continuing-resolutions-work.html</loc>
@@ -153,12 +153,20 @@
     <lastmod>2026-11-16</lastmod>
   </url>
   <url>
+    <loc>https://govconceo.org/reports/2026-12-11-eo-14439-contractor-congressional-requests.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://govconceo.org/reports/2026-12-11-section-301-excess-capacity-proposals.html</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
     <loc>https://govconceo.org/sections/cyber-compliance.html</loc>
     <lastmod>2026-11-12</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/sections/far-overhaul.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/sections/budget-pipeline.html</loc>
@@ -170,6 +178,6 @@
   </url>
   <url>
     <loc>https://govconceo.org/sections/supply-chain.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>

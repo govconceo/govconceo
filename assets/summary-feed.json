@@ -1,6 +1,6 @@
 {
   "title": "GovCon CEO Baseline Briefing: Five Forces Shaping Federal Contracting",
-  "date": "2026-11-16",
+  "date": "2026-12-11",
   "status": "published",
   "disclaimer": "Not legal advice. Every claim is tied to a primary official source opened for this briefing. Secondary sources are not used as the basis of a fact.",
   "namingNote": "Official White House, OMB, and Department documents opened for this briefing use “Department of War” or “DOW” in addition to, or in place of, “Department of Defense.” This briefing uses “DoD/DoW.”",
@@ -122,6 +122,21 @@
       "label": "FAR Overhaul",
       "url": "sections/far-overhaul.html",
       "reports": [
+        {
+          "headline": "Executive Order 14439 Requires Federal Contractors to Notify the White House of Congressional Requests",
+          "date": "2026-12-11",
+          "url": "reports/2026-12-11-eo-14439-contractor-congressional-requests.html",
+          "dek": "Executive Order 14439, signed November 20, 2026, requires all Federal contractors and their subcontractors to notify the White House and contracting agencies of congressional requests about their government work and to follow withholding instructions on privileged communications. Agencies may consider termination or debarment for non-compliance.",
+          "wordCount": 1279,
+          "readingMinutes": 6,
+          "takeaways": [
+            "A new contractor duty took effect by executive order. Executive Order 14439, signed November 20, 2026, and published November 25 at 91 FR 76627, says all Federal contractors “must immediately” notify the White House and their contracting agencies of any pending or future congressional request about their communications or work with the executive branch.",
+            "Contractors must follow withholding instructions. The order requires contractors to abide by White House and agency instructions on withholding communications that the White House or the agency has determined are protected by executive privilege.",
+            "Subcontractors are covered. Section 2(c) applies the requirements to subcontractors on Federal contracts and tells agencies to make prime contractors responsible for subcontractor compliance.",
+            "Non-compliance can reach termination or debarment. Section 4 directs contracting agencies to consider “all appropriate actions, consistent with applicable law,” including potential termination or cancellation of contracts and potential debarment or suspension.",
+            "Implementation details are still pending. Agencies must “promptly inform” contractors, and OMB must develop compliance guidance. As of December 11, 2026, no OMB memorandum and no FAR or agency rule implementing the order was found in the official sources opened for this report."
+          ]
+        },
         {
           "headline": "GSA Issues MAS Refresh 34, Removing the 20-Year Contract Limit and Adding an LLM Safeguarding Clause",
           "date": "2026-11-16",
@@ -297,14 +312,14 @@
           "category": "Budget Explainer"
         },
         {
-          "headline": "FY2027 Is Running on a Continuing Resolution Through December 11",
+          "headline": "FY2027 Continuing Resolution: P.L. 119-103 Funding Expires December 11",
           "date": "2026-11-10",
           "url": "reports/2026-11-10-fy2027-continuing-resolution.html",
-          "dek": "Nov 10, 2026: FY2027 is running on a continuing resolution (P.L. 119-103) through December 11. No regular appropriations act was located. The House passed the FY2027 NDAA 216–212 on July 22.",
+          "dek": "Nov 10, 2026: FY2027 began on a continuing resolution (P.L. 119-103) that expires December 11. No regular appropriations act was located. The House passed the FY2027 NDAA 216–212 on July 22. Update, Dec 11: the House passed a further CR to March 19, 2027, on December 9; Senate action was pending.",
           "wordCount": 1505,
           "readingMinutes": 8,
           "takeaways": [
-            "FY2027 is on a CR through December 11. Division A of Public Law 119-103, the Continuing Appropriations and Extensions Act, 2027, approved September 2, 2026, provides continuing appropriations from October 1, 2026, through December 11, 2026. OMB Bulletin No. 27-01, dated September 28, 2026, automatically apportions that CR through December 11, 2026, and any extension of that period.",
+            "FY2027 began on a CR that expires December 11. Division A of Public Law 119-103, the Continuing Appropriations and Extensions Act, 2027, approved September 2, 2026, provides continuing appropriations from October 1, 2026, through December 11, 2026. OMB Bulletin No. 27-01, dated September 28, 2026, automatically apportions that CR through December 11, 2026, and any extension of that period.",
             "No full-year bill yet. No regular FY2027 appropriations act was located in the official sources opened for this report.",
             "The $1.5 trillion figure is a request. The White House’s Fiscal Year 2027 Topline fact sheet requests $1.5 trillion in total budgetary resources for 2027 defense, including $1.1 trillion in base discretionary budget authority for the Department of War and $350 billion in additional mandatory resources through reconciliation.",
             "The House-passed NDAA authorizes; it does not appropriate. The House passed H.R. 8800, the National Defense Authorization Act for Fiscal Year 2027, on July 22, 2026, by 216–212 (Clerk of the House, Roll Call 278).",
@@ -325,7 +340,7 @@
             "Part of the defense increase is mandatory, not appropriated. The War line \"includes mandatory resources.\" OMB notes a proposed \"additional $350 billion in mandatory funding for DOW.\"",
             "Seven lines grow. War, Justice, NNSA, VA, Transportation, DOE overall and GSA.",
             "The deepest percentage cuts are at SBA (−67.2%), NSF (−54.7%), EPA (−52.4%), State and International (−30.4%), the Corps of Engineers (−28.3%), Labor (−25.9%) and NASA (−23.0%).",
-            "This is a request. FY2027 is running on a CR at FY2026 rates through Dec 11, 2026 (P.L. 119-103)."
+            "This is a request. FY2027 began on a CR at FY2026 rates (P.L. 119-103) that expires Dec 11, 2026."
           ],
           "category": "Budget Analysis"
         },
@@ -476,6 +491,21 @@
       "label": "Supply Chain",
       "url": "sections/supply-chain.html",
       "reports": [
+        {
+          "headline": "USTR Proposes Section 301 Tariffs on 14 Economies Over Manufacturing Excess Capacity; Comments Due January 5",
+          "date": "2026-12-11",
+          "url": "reports/2026-12-11-section-301-excess-capacity-proposals.html",
+          "dek": "On December 3, 2026, USTR found the excess-capacity practices of 14 economies actionable under Section 301 and proposed additional duties: up to 20 percent on China, with a 40 percent alternative, and up to 35 percent on Vietnam. Comments and hearing requests are due January 5, 2027; hearings begin January 25.",
+          "wordCount": 1433,
+          "readingMinutes": 7,
+          "takeaways": [
+            "USTR found 14 economies’ practices actionable. On December 3, 2026, USTR published 14 notices determining that each economy’s acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors “are unreasonable and burden or restrict U.S. commerce” and are actionable under Section 301. Each notice proposes additional duties on that economy’s products.",
+            "China: up to 20 percent, or up to 40 percent. USTR proposes tariffs of up to 20 percent on goods of China not in the annexes, and up to 10 percent on Annex A goods, net of the forced-labor Section 301 duty, with Annex B exemptions. If engagement with China falls short, USTR proposes up to 40 percent on all goods of China.",
+            "Vietnam: up to 35 percent. USTR proposes tariffs of up to 35 percent, net of existing Section 301 tariffs, on all goods of Vietnam, with exemptions. It may adjust for Section 232 duties or for a 20 percent rate if Vietnam reaches a reciprocal trade agreement.",
+            "Comment and hearing deadlines are January 5. Written comments and requests to appear, with a testimony summary, are due January 5, 2027. Public hearings begin January 25, 2027, at the U.S. International Trade Commission.",
+            "These are proposals. No additional duty under these notices is in effect. The notices propose action and request comment."
+          ]
+        },
         {
           "headline": "USTR Extends All 178 Current Section 301 China Product Exclusions",
           "date": "2026-11-12",

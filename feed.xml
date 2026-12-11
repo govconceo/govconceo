@@ -5,8 +5,22 @@
     <link>https://govconceo.org/</link>
     <description>Reports for U.S. government contractors, sourced to official primary documents. Not legal advice.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 16 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://govconceo.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>USTR Proposes Section 301 Tariffs on 14 Economies Over Manufacturing Excess Capacity; Comments Due January 5</title>
+      <link>https://govconceo.org/reports/2026-12-11-section-301-excess-capacity-proposals.html</link>
+      <guid isPermaLink="true">https://govconceo.org/reports/2026-12-11-section-301-excess-capacity-proposals.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>On December 3, 2026, USTR found the excess-capacity practices of 14 economies actionable under Section 301 and proposed additional duties: up to 20 percent on China, with a 40 percent alternative, and up to 35 percent on Vietnam. Comments and hearing requests are due January 5, 2027; hearings begin January 25.</description>
+    </item>
+    <item>
+      <title>Executive Order 14439 Requires Federal Contractors to Notify the White House of Congressional Requests</title>
+      <link>https://govconceo.org/reports/2026-12-11-eo-14439-contractor-congressional-requests.html</link>
+      <guid isPermaLink="true">https://govconceo.org/reports/2026-12-11-eo-14439-contractor-congressional-requests.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Executive Order 14439, signed November 20, 2026, requires all Federal contractors and their subcontractors to notify the White House and contracting agencies of congressional requests about their government work and to follow withholding instructions on privileged communications. Agencies may consider termination or debarment for non-compliance.</description>
+    </item>
     <item>
       <title>GSA Issues MAS Refresh 34, Removing the 20-Year Contract Limit and Adding an LLM Safeguarding Clause</title>
       <link>https://govconceo.org/reports/2026-11-16-gsa-mas-refresh-34.html</link>
@@ -57,11 +71,11 @@
       <description>The mechanics of the FY2027 continuing resolution (P.L. 119-103), clause by clause: the funding rate, the new-start ban, the DoD production limits, the &quot;most limited funding action&quot; rule, anomalies, and the FAR tools contracting officers use during a CR.</description>
     </item>
     <item>
-      <title>FY2027 Is Running on a Continuing Resolution Through December 11</title>
+      <title>FY2027 Continuing Resolution: P.L. 119-103 Funding Expires December 11</title>
       <link>https://govconceo.org/reports/2026-11-10-fy2027-continuing-resolution.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-10-fy2027-continuing-resolution.html</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Nov 10, 2026: FY2027 is running on a continuing resolution (P.L. 119-103) through December 11. No regular appropriations act was located. The House passed the FY2027 NDAA 216–212 on July 22.</description>
+      <description>Nov 10, 2026: FY2027 began on a continuing resolution (P.L. 119-103) that expires December 11. No regular appropriations act was located. The House passed the FY2027 NDAA 216–212 on July 22. Update, Dec 11: the House passed a further CR to March 19, 2027, on December 9; Senate action was pending.</description>
     </item>
     <item>
       <title>RFO Part-by-Part Tracker: 53 FAR Parts, 8 Proposed Rules, 15 Parts Still Waiting</title>
