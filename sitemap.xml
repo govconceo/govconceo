@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://govconceo.org/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/deadlines.html</loc>
@@ -10,11 +10,11 @@
   </url>
   <url>
     <loc>https://govconceo.org/about.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/feed.xml</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-10-11-buy-american-thresholds.html</loc>
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-fy2027-continuing-resolution.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/reports/2026-11-10-how-continuing-resolutions-work.html</loc>
@@ -165,6 +165,10 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://govconceo.org/reports/2026-12-14-hr-1520-stopgap-march-19-contractors.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://govconceo.org/sections/cyber-compliance.html</loc>
     <lastmod>2026-11-12</lastmod>
   </url>
@@ -174,7 +178,7 @@
   </url>
   <url>
     <loc>https://govconceo.org/sections/budget-pipeline.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://govconceo.org/sections/ai-advanced-tech.html</loc>

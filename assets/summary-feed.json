@@ -1,6 +1,6 @@
 {
   "title": "GovCon CEO Baseline Briefing: Five Forces Shaping Federal Contracting",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "published",
   "disclaimer": "Not legal advice. Every claim is tied to a primary official source opened for this briefing. Secondary sources are not used as the basis of a fact.",
   "namingNote": "Official White House, OMB, and Department documents opened for this briefing use “Department of War” or “DOW” in addition to, or in place of, “Department of Defense.” This briefing uses “DoD/DoW.”",
@@ -262,6 +262,24 @@
       "label": "Budget & Pipeline",
       "url": "sections/budget-pipeline.html",
       "reports": [
+        {
+          "headline": "H.R. 1520 Signed: Ten Bills on a CR to March 19, Two Full-Year, New Defense Exceptions",
+          "date": "2026-12-14",
+          "url": "reports/2026-12-14-hr-1520-stopgap-march-19-contractors.html",
+          "dek": "The President signed H.R. 1520 on December 12, 2026. It continues funding for ten of the twelve regular spending bills through March 19, 2027, enacts full-year military construction, VA and legislative branch funding, and adds defense exceptions, including Navy shipbuilding, missiles and a $2 billion cybersecurity and AI appropriation. No public law number had been assigned as of December 14.",
+          "wordCount": 2844,
+          "readingMinutes": 14,
+          "takeaways": [
+            "Signed December 12; no public law number yet. The White House says the President signed H.R. 1520 on Saturday, December 12, 2026. Congress.gov lists “Signed by President” (12/12/2026) as the latest action. As of December 14, 2026, no public law number had been assigned in the sources we opened.",
+            "Ten of the twelve spending bills run on a CR through March 19, 2027. Division A, section 101 replaces the section 106(3) end date in P.L. 119-103 with “March 19, 2027.” Funding for an activity ends sooner if its regular FY2027 appropriations act is enacted first.",
+            "Two bills are funded for the full year. Division B (Legislative Branch) and Division C (Military Construction, Veterans Affairs, and Related Agencies) appropriate for the fiscal year ending September 30, 2027.",
+            "The CR’s limits still apply. The Act changes dates and adds exceptions. It does not repeal the P.L. 119-103 limits on new production, higher production rates, new starts and front-loaded spending.",
+            "New defense exceptions. They cover Navy shipbuilding, Air Force missiles, the Maven Smart System, THAAD interceptors, $2.0 billion for cybersecurity and artificial intelligence, and $300 million for classified Air Force activities.",
+            "Extra money is not automatic. OMB’s CR bulletin automatically apportions only the pro-rata share. “Spend-faster” language needs an account-specific apportionment, and we found none published.",
+            "The next cliff is Friday, March 19, 2027. Nothing in the law funds the ten bills past that date."
+          ],
+          "category": "Market Intelligence"
+        },
         {
           "headline": "HUD Will Reorganize Its Operating Model, Including a Centralized Early-Acquisition Hub at OCPO",
           "date": "2026-11-12",
