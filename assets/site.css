@@ -5,4 +5,5 @@
 .site-ticker-label a{color:#fff;text-decoration:none}
 .site-ticker-label a:hover{text-decoration:underline;text-underline-offset:3px}
 .site-ticker-label a:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.site-ticker-item.is-passed{opacity:.7}
+/* Deadline anchors: keep the target entry below the sticky ticker and navigation. */
+[id^="deadline-"]{scroll-margin-top:11.5rem}

@@ -25,6 +25,9 @@ Rules:
     if any description ends inside a clause or section number (FAR 52., GSAR 552.,
     P.L., U.S., No., Sec., DFARS 252., ...).
   * Deadlines are read from deadlines.html, so the feeds always match the page.
+    Each deadline <li> gets id="deadline-<date>-<slug of shortLabel>", and each item
+    in the JSON gets the same value as `anchor`. The build writes the ids; --check
+    reports them if they are stale, missing or duplicated.
   * A closing curly quote used as an opening quote (”Word) is turned into “Word
     in feed descriptions and takeaways.
   * --check builds in memory and reports whether the files on disk are current.
@@ -181,13 +184,48 @@ def build_rss(feed: dict, old_rss: str, build_date: dt.date) -> str:
 
 
 # ---------------------------------------------------------------- deadlines
+DL_LI = re.compile(r'<li class="dl-item ([^"]*)" data-date="([^"]*)"([^>]*)>')
+
+
+def deadline_anchor(date: str, label: str) -> str:
+    """Stable id for a deadline entry: deadline-<date>-<slug of its shortLabel>."""
+    slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+    return f"deadline-{date}-{slug}"
+
+
+def sync_deadline_anchors(dl_labels: dict) -> tuple[str, list[str]]:
+    """Return deadlines.html with each deadline <li> carrying its anchor id, plus problems."""
+    t = (ROOT / "deadlines.html").read_text()
+    problems = []
+    out, pos, used = [], 0, set()
+    for m in DL_LI.finditer(t):
+        cls, date, rest = m.group(1), m.group(2), m.group(3)
+        end = t.find("</li>", m.end())
+        b = t[m.end():end]
+        title = text_of(re.search(r'<h3 class="dl-title">(.*?)</h3>', b, re.S).group(1))
+        label = dl_labels.get(f"{date}|{title}", "")
+        if not label:
+            continue
+        anchor = deadline_anchor(date, label)
+        if anchor in used:
+            problems.append(f"duplicate deadline anchor: {anchor}")
+        used.add(anchor)
+        rest = re.sub(r'\s+id="[^"]*"', "", rest)
+        out.append(t[pos:m.start()])
+        out.append(f'<li class="dl-item {cls}" data-date="{date}" id="{anchor}"{rest}>')
+        pos = m.end()
+    out.append(t[pos:])
+    return "".join(out), problems
+
+
 def parse_deadlines(as_of: dt.date, dl_labels: dict) -> dict:
     t = (ROOT / "deadlines.html").read_text()
     lc = re.search(r"<strong>Last checked:</strong> <time datetime=\"([^\"]+)\"", t).group(1)
     counts = re.search(r"· (\d+) upcoming, (\d+) passed", t)
     items = []
-    for m in re.finditer(r'<li class="dl-item ([^"]*)" data-date="([^"]*)"[^>]*>(.*?)</li>', t, re.S):
-        cls, date, b = m.group(1), m.group(2), m.group(3)
+    for m in re.finditer(r'<li class="dl-item ([^"]*)" data-date="([^"]*)"([^>]*)>(.*?)</li>', t, re.S):
+        cls, date, attrs, b = m.group(1), m.group(2), m.group(3), m.group(4)
+        id_m = re.search(r'\sid="([^"]*)"', attrs)
         d = dt.date.fromisoformat(date)
         sec = H.unescape(re.search(r'<span class="dl-chip">([^<]*)</span>', b).group(1))
         kind_m = re.search(r'<span class="dl-kind">([^<]*)</span>', b)
@@ -220,6 +258,7 @@ def parse_deadlines(as_of: dt.date, dl_labels: dict) -> dict:
             "date": date,
             "title": title,
             "shortLabel": dl_labels.get(f"{date}|{title}", ""),
+            "anchor": deadline_anchor(date, dl_labels.get(f"{date}|{title}", "")),
             "section": sec,
             "kind": H.unescape(kind_m.group(1)) if kind_m else "",
             "status": status,
@@ -365,6 +404,11 @@ def main() -> int:
     problems = build_reports(feed, updates, labels)
     feed["date"] = a.date
     dl_labels = json.loads((ROOT / "src/deadline-short-labels.json").read_text())["labels"]
+    dl_html_new, anchor_problems = sync_deadline_anchors(dl_labels)
+    dl_html_path = ROOT / "deadlines.html"
+    if not a.check and dl_html_new != dl_html_path.read_text():
+        dl_html_path.write_text(dl_html_new)
+        print("updated deadline anchor ids in deadlines.html")
     dl = parse_deadlines(as_of, dl_labels)
     feed["deadlines"] = dl
 
@@ -388,6 +432,19 @@ def main() -> int:
     for key in dl_labels:
         if key not in used:
             problems.append(f"deadline label key matches no entry: {key}")
+    problems += anchor_problems
+    page_ids = re.findall(r'\sid="([^"]*)"', dl_html_path.read_text())
+    if a.check and dl_html_new != dl_html_path.read_text():
+        problems.append("deadlines.html anchor ids are stale; run: python3 src/build_feeds.py --date " + a.date)
+    anchors = [it["anchor"] for it in dl["items"]]
+    if len(set(anchors)) != len(anchors):
+        problems.append("deadline anchors are not unique")
+    for it in dl["items"]:
+        if page_ids.count(it["anchor"]) != 1:
+            problems.append(f"deadline anchor missing on deadlines.html: {it['anchor']}")
+        if len(page_ids) != len(set(page_ids)):
+            problems.append("duplicate ids on deadlines.html")
+            break
     if '"short_label"' in json.dumps(feed, ensure_ascii=False) or '"short_label"' in json.dumps(dl, ensure_ascii=False):
         problems.append("legacy short_label key present in output")
 

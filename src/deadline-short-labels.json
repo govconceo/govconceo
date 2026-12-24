@@ -1,10 +1,10 @@
 {
-  "_comment": "Short, scrollable labels for deadlines.html entries, keyed by '<date>|<full title as on the page>'. src/build_feeds.py writes each as shortLabel and fails if any deadline has no label, a label is longer than 48 characters or 7 words, or a key no longer matches an entry.",
+  "_comment": "Short, scrollable labels for deadlines.html entries, keyed by '<date>|<full title as on the page>'. src/build_feeds.py writes each as shortLabel and fails if any deadline has no label, a label is longer than 48 characters or 7 words, or a key no longer matches an entry. Each deadline also gets a stable anchor id 'deadline-<date>-<slug of shortLabel>', used on deadlines.html and by the ticker links (src/apply_ticker.py). Labels should not repeat the deadline's own date.",
   "labels": {
     "2026-10-19|Comment periods closed on the last four FAR overhaul (RFO) proposed rules": "RFO proposed-rule comments closed",
-    "2026-12-11|Funding under the FY2027 continuing resolution (P.L. 119-103) ended at the end of December 11": "FY2027 CR funding ended Dec 11",
+    "2026-12-11|Funding under the FY2027 continuing resolution (P.L. 119-103) ended at the end of December 11": "FY2027 CR funding ended",
     "2026-12-19|FAR Council proposed rule on post-quantum cryptography is due (EO 14412 § 6(c))": "Post-quantum FAR rule was due",
-    "2026-12-24|Federal agencies are closed on December 24 by executive order": "Federal agencies closed Dec 24",
+    "2026-12-24|Federal agencies are closed on December 24 by executive order": "Federal agencies closed",
     "2027-01-01|DoD stops issuing most waivers under 10 U.S.C. 4872(c)(1) (EO 14415 § 2)": "DoD waiver limits take effect",
     "2027-01-05|USTR Section 301 excess-capacity proposals: written comments and requests to appear are due": "USTR 301 tariffs: comments due",
     "2027-01-07|FASC interim rule listing drone “associated elements” takes effect; comments are due the same day": "FASC drone rule takes effect",

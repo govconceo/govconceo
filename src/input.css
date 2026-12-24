@@ -659,6 +659,8 @@ main {
   outline-offset: 3px;
 }
 
-.site-ticker-item.is-passed {
-  opacity: 0.7;
+
+/* Deadline anchors: keep the target entry below the sticky ticker and navigation. */
+[id^="deadline-"] {
+  scroll-margin-top: 11.5rem;
 }

@@ -6,6 +6,10 @@ The ticker shows the next deadlines from assets/deadlines.json (status "today" o
 The day counts are baked in for the build date, and assets/site-nav.js recomputes them
 in the browser from each item's data-date, so they never go stale.
 
+Each item links to its own entry on deadlines.html (deadlines.html#<anchor>), where the
+anchor is the id written on that deadline by src/build_feeds.py. --check verifies every
+ticker #fragment matches exactly one id on deadlines.html.
+
 The second (loop) copy of the list is aria-hidden="true" and its links carry
 tabindex="-1", so screen readers and keyboard users meet each item only once.
 
@@ -50,6 +54,12 @@ def pick(deadlines: dict, as_of: dt.date, count: int) -> list[dict]:
     return items[:count]
 
 
+def deadline_anchor(date: str, label: str) -> str:
+    """Same rule as src/build_feeds.py: deadline-<date>-<slug of shortLabel>."""
+    slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+    return f"deadline-{date}-{slug}"
+
+
 def render_list(items: list[dict], as_of: dt.date, prefix: str, dup: bool) -> str:
     lines = []
     if dup:
@@ -63,7 +73,7 @@ def render_list(items: list[dict], as_of: dt.date, prefix: str, dup: bool) -> st
         tab = ' tabindex="-1"' if dup else ""
         lines += [
             f'            <li class="site-ticker-item" data-date="{it["date"]}">',
-            f'                <a href="{prefix}deadlines.html" title="{H.escape(it["title"], quote=True)}"{tab}>'
+            f'                <a href="{prefix}deadlines.html#{deadline_anchor(it["date"], label)}" title="{H.escape(it["title"], quote=True)}"{tab}>'
             f'{H.escape(label)} · <time datetime="{it["date"]}">{MON[d.month - 1]} {d.day}</time>'
             f' · <span class="site-ticker-count">{count_text(days)}</span></a>',
             "            </li>",
@@ -100,6 +110,18 @@ def main() -> int:
     missing = [i["title"] for i in items if not i.get("shortLabel")]
     if missing:
         print("PROBLEMS: deadlines without shortLabel:", missing)
+        return 1
+
+    page_ids = re.findall(r'\sid="([^"]*)"', (ROOT / "deadlines.html").read_text())
+    bad = []
+    for it in items:
+        a_id = deadline_anchor(it["date"], it.get("shortLabel") or it["title"])
+        if it.get("anchor") and it["anchor"] != a_id:
+            bad.append(f"{a_id} != deadlines.json anchor {it['anchor']}")
+        if page_ids.count(a_id) != 1:
+            bad.append(f"{a_id} is not a unique id on deadlines.html")
+    if bad:
+        print("PROBLEMS: ticker anchors:", bad)
         return 1
 
     stale, pages = [], 0
