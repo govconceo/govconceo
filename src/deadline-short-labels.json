@@ -1,0 +1,31 @@
+{
+  "_comment": "Short, scrollable labels for deadlines.html entries, keyed by '<date>|<full title as on the page>'. src/build_feeds.py writes each as shortLabel and fails if any deadline has no label, a label is longer than 48 characters or 7 words, or a key no longer matches an entry.",
+  "labels": {
+    "2026-10-19|Comment periods closed on the last four FAR overhaul (RFO) proposed rules": "RFO proposed-rule comments closed",
+    "2026-12-11|Funding under the FY2027 continuing resolution (P.L. 119-103) ended at the end of December 11": "FY2027 CR funding ended Dec 11",
+    "2026-12-19|FAR Council proposed rule on post-quantum cryptography is due (EO 14412 § 6(c))": "Post-quantum FAR rule was due",
+    "2026-12-24|Federal agencies are closed on December 24 by executive order": "Federal agencies closed Dec 24",
+    "2027-01-01|DoD stops issuing most waivers under 10 U.S.C. 4872(c)(1) (EO 14415 § 2)": "DoD waiver limits take effect",
+    "2027-01-05|USTR Section 301 excess-capacity proposals: written comments and requests to appear are due": "USTR 301 tariffs: comments due",
+    "2027-01-07|FASC interim rule listing drone “associated elements” takes effect; comments are due the same day": "FASC drone rule takes effect",
+    "2027-01-09|178 Section 301 China product exclusions run through 11:59 p.m. Eastern": "China 301 exclusions end",
+    "2027-01-15|CBP supply-chain visibility rulemaking (ANPRM): comments due, extended from December 1": "CBP supply-chain comments due",
+    "2027-01-15|BIS Section 232 investigation of imports of batteries and their derivatives, including battery energy storage systems: comments due": "BIS battery 232 comments due",
+    "2027-01-16|DoD’s all-tier supply-chain mapping policy and guidance are due (EO 14415 § 3(a))": "DoD supply-chain mapping due",
+    "2027-01-19|BIS remote-access rule for advanced AI chips: comments due (rule effective since November 19, 2026)": "BIS AI-chip access comments due",
+    "2027-01-21|BIS DPAS critical-minerals allocation order correction: comments due": "BIS minerals order comments due",
+    "2027-01-22|DoD asks industry about the UK Reciprocal Defense Procurement Agreement": "DoD UK procurement input due",
+    "2027-01-25|Section 301 Committee hearings begin at the U.S. International Trade Commission, 10:00 a.m.": "Section 301 hearings begin",
+    "2027-02-05|State Department ITAR reexport/retransfer exemption and general licenses IFR: comments due": "ITAR reexport rule comments due",
+    "2027-02-08|DoD profit-policy request for information: comments due": "DoD profit-policy comments due",
+    "2027-02-08|FAR information collection on implementing FASCSA orders: comments due": "FAR FASCSA data comments due",
+    "2027-02-10|MAS Refresh 34: accept the mass modification no later than 90 days after it is issued": "MAS Refresh 34 acceptance due",
+    "2027-02-16|BIS rule on critical quantum and semiconductor technologies: comments due (rule effective since December 15, 2026)": "BIS quantum rule comments due",
+    "2027-02-19|BIS Combined Space Reform interim final rule (EAR): comments due": "BIS space rule comments due",
+    "2027-02-20|SBA revised SBIR/STTR commercialization minimum performance standard takes effect": "SBA SBIR standard takes effect",
+    "2027-02-28|USTR must decide the Vietnam intellectual-property Section 301 investigation “no later than” this date": "USTR Vietnam 301 decision due",
+    "2027-03-19|The further CR, H.R. 1520, funds other federal agencies through this date": "H.R. 1520 funding runs through",
+    "2027-03-19|FAR Council proposed rule on contractor vulnerability disclosure programs is due (EO 14412 § 6(d))": "Vulnerability disclosure rule due",
+    "2027-09-30|GSA phases out the voluntary HACS Incident Response subgroup at the end of Fiscal Year 2027": "GSA HACS subgroup phases out"
+  }
+}

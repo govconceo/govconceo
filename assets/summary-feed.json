@@ -28,7 +28,6 @@
             "DOJ cites missing plans. MORSECORP, Raytheon/Nightwing and ILC Dover settlements all included allegations or admissions about missing or outdated SSPs. Penn State's turned on plan-of-action dates."
           ],
           "category": "Compliance Explainer",
-          "short_label": "What assessors look for in an SSP and POA&M",
           "shortLabel": "What assessors look for in an SSP and POA&M"
         },
         {
@@ -47,7 +46,6 @@
             "A false score is FCA exposure. In March 2025 MORSECORP admitted it posted 104 in January 2021 when a consultant later put its score at -142. It paid $4.6 million."
           ],
           "category": "Compliance Explainer",
-          "short_label": "SPRS scores: the 110-point number checked before award",
           "shortLabel": "SPRS scores: the 110-point number checked before award"
         },
         {
@@ -66,7 +64,6 @@
             "The statute bites hard. The FCA allows treble damages plus per-claim penalties of $14,308 to $28,619. \"Knowingly\" includes reckless disregard and needs no proof of intent to defraud."
           ],
           "category": "Enforcement Tracker",
-          "short_label": "18 DOJ cyber-fraud resolutions since 2022, about $82.5M",
           "shortLabel": "18 DOJ cyber-fraud resolutions since 2022, about $82.5M"
         },
         {
@@ -85,7 +82,6 @@
             "A consolidation is proposed. FAR Case 2026-001 would fold 52.204-23, -25, -27 and -30 into one clause, 52.240-3, and move 52.204-21 to 52.240-5. Nothing is final yet."
           ],
           "category": "Compliance Playbook",
-          "short_label": "Which cyber clauses flow down, and with what exceptions",
           "shortLabel": "Which cyber clauses flow down, and with what exceptions"
         },
         {
@@ -103,7 +99,6 @@
             "2028 clause dates remain. The published DFARS text at 204.7504, effective May 7, 2026, still sets later dates for use of clause 252.204-7021, including November 10, 2028, for contractor systems that will process, store, or transmit FCI or CUI (with a COTS exception). The official sources opened for this report do not show that text as superseded."
           ],
           "category": "Regulatory Enforcement",
-          "short_label": "CMMC Phase 2 is suspended; only self-assessments required",
           "updated": "2026-12-11",
           "shortLabel": "CMMC Phase 2 is suspended; only self-assessments required"
         },
@@ -124,7 +119,6 @@
             "A FAR-wide 72-hour rule is proposed. FAR Case 2026-001 would set 72 hours for CUI incidents governmentwide, with non-DoD reports going to CISA. The January 2025 version had proposed 8 hours. Neither is final."
           ],
           "category": "Compliance Playbook",
-          "short_label": "DFARS 7012: report incidents in 72 hours, hold data 90 days",
           "shortLabel": "DFARS 7012: report incidents in 72 hours, hold data 90 days"
         }
       ]
@@ -149,7 +143,6 @@
             "Non-compliance can reach termination or debarment. Section 4 directs contracting agencies to consider “all appropriate actions, consistent with applicable law,” including potential termination or cancellation of contracts and potential debarment or suspension.",
             "Implementation details are still pending. Agencies must “promptly inform” contractors, and OMB must develop compliance guidance. As of December 11, 2026, no OMB memorandum and no FAR or agency rule implementing the order was found in the official sources opened for this report."
           ],
-          "short_label": "EO 14439: report congressional requests",
           "shortLabel": "EO 14439: report congressional requests"
         },
         {
@@ -166,7 +159,6 @@
             "The 20-year limit on schedule contract duration is removed (552.238-116).",
             "The refresh adds optional FSS domestic-end-product certificate 552.238-130 and LLM safeguarding clause 552.239-7001, and phases out the voluntary HACS Incident Response subgroup at the end of Fiscal Year 2027."
           ],
-          "short_label": "GSA MAS Refresh 34: 20-year limit removed",
           "shortLabel": "GSA MAS Refresh 34: 20-year limit removed"
         },
         {
@@ -185,7 +177,6 @@
             "No final rule yet. No final RFO rule was found in the Federal Register as of Nov 7, 2026. The model deviations, as adopted by each agency, remain the operative text."
           ],
           "category": "FAR Tracker",
-          "short_label": "RFO tracker: 8 proposed rules out, 15 parts still waiting",
           "updated": "2026-12-11",
           "shortLabel": "RFO tracker: 8 proposed rules out, 15 parts still waiting"
         },
@@ -205,7 +196,6 @@
             "Companion 3.0 is guidance, not a rule. The FAR Companion, Version 3.0, was posted on Acquisition.gov on October 30, 2026. It is nonregulatory guidance, not a final FAR rule."
           ],
           "category": "FAR Modernization",
-          "short_label": "FAR overhaul enters formal rulemaking; no final rules yet",
           "shortLabel": "FAR overhaul enters formal rulemaking; no final rules yet"
         },
         {
@@ -224,7 +214,6 @@
             "GAO's FY2025 numbers. 1,688 cases filed (down 6%), a 14% sustain rate and a 52% effectiveness rate."
           ],
           "category": "FAR Analysis",
-          "short_label": "Bid protests under the new FAR: agency changes, GAO stays",
           "shortLabel": "Bid protests under the new FAR: agency changes, GAO stays"
         },
         {
@@ -243,7 +232,6 @@
             "Much of this is already in use. The model Part 15 deviation on Acquisition.gov, issued Sep 30, 2025, already contains the \"further negotiate\" text."
           ],
           "category": "FAR Analysis",
-          "short_label": "Part 15 rewrite replaces discussions with negotiations",
           "shortLabel": "Part 15 rewrite replaces discussions with negotiations"
         },
         {
@@ -262,7 +250,6 @@
             "Annual reps change too. FAR Case 2026-001 would remove 52.204-8. Only entity-level reps would stay in SAM; procurement-specific ones would move into solicitations."
           ],
           "category": "FAR Analysis",
-          "short_label": "Commercial buys: off-list clauses would need a deviation",
           "shortLabel": "Commercial buys: off-list clauses would need a deviation"
         },
         {
@@ -281,7 +268,6 @@
             "Size standards are open for comment. SBA proposed new size standards for 338 industries. Comments close Nov 20, 2026 ."
           ],
           "category": "FAR Analysis",
-          "short_label": "FAR Part 19: deviation in force, no proposed rule yet",
           "shortLabel": "FAR Part 19: deviation in force, no proposed rule yet"
         }
       ]
@@ -309,7 +295,6 @@
             "The next cliff is Friday, March 19, 2027. Nothing in the law funds the ten bills past that date."
           ],
           "category": "Market Intelligence",
-          "short_label": "Stopgap signed: funding runs to Mar. 19",
           "updated": "2026-12-17",
           "shortLabel": "Stopgap signed: funding runs to Mar. 19"
         },
@@ -328,7 +313,6 @@
             "Not every change is tied to the 90-day clock. The notice says not all described changes “rise to the level legally requiring a 90-day notice period and may be implemented by the Department at its convenience.” Full implementation is “expected to occur within Fiscal Year 2026 for some offices while others will continue working towards full implementation in Fiscal Year 2027.”"
           ],
           "category": "Agency Organization",
-          "short_label": "HUD will reorganize, with an OCPO early-acquisition hub",
           "shortLabel": "HUD will reorganize, with an OCPO early-acquisition hub"
         },
         {
@@ -346,7 +330,6 @@
             "The solicitation is what counts. GSA says final decisions on competition, small business participation and value are made \"if and when a solicitation is posted to SAM.gov.\""
           ],
           "category": "Budget Explainer",
-          "short_label": "Agency procurement forecasts are not commitments",
           "shortLabel": "Agency procurement forecasts are not commitments"
         },
         {
@@ -365,7 +348,6 @@
             "It was set to expire Dec 11, 2026 unless a full-year bill or another CR was enacted first (Sec. 106). Update, Dec 13: H.R. 1520, signed December 12, extends funding through March 19, 2027."
           ],
           "category": "Budget Explainer",
-          "short_label": "How continuing resolutions work, and what they do to awards",
           "updated": "2026-12-13",
           "shortLabel": "How continuing resolutions work, and what they do to awards"
         },
@@ -384,7 +366,6 @@
             "The $87.6 billion supplemental is also a request. On June 24, 2026, the OMB Director transmitted a request for $87.6 billion in supplemental funding, including $67.1 billion for the Department of War. This report treats that document as a request, not as enacted funding."
           ],
           "category": "Market Intelligence",
-          "short_label": "CR signed Dec. 12; funding now runs to Mar. 19",
           "updated": "2026-12-14",
           "shortLabel": "CR signed Dec. 12; funding now runs to Mar. 19"
         },
@@ -404,7 +385,6 @@
             "This is a request. FY2027 began on a CR at FY2026 rates (P.L. 119-103) that was set to expire Dec 11, 2026. Update, Dec 13: funding now runs through March 19, 2027 under H.R. 1520, signed December 12."
           ],
           "category": "Budget Analysis",
-          "short_label": "FY2027 request: defense up 42.1%, non-defense down 10.0%",
           "updated": "2026-12-17",
           "shortLabel": "FY2027 request: defense up 42.1%, non-defense down 10.0%"
         },
@@ -423,7 +403,6 @@
             "DoD has a 20% rule for the last two months. It applies to its one-year funds (P.L. 119-75, Div. A, Sec. 8004). Aggregate USAspending data cannot test compliance with it."
           ],
           "category": "Budget Analysis",
-          "short_label": "September was 19.5% of FY2025 contract obligations",
           "updated": "2026-12-13",
           "shortLabel": "September was 19.5% of FY2025 contract obligations"
         },
@@ -443,7 +422,6 @@
             "The budget proposes structural moves. These include USDA hubs, wildland fire unified at Interior, CWMD into CISA, and career and technical education moved to Labor."
           ],
           "category": "Budget Analysis",
-          "short_label": "Five reorganization executive orders are in force",
           "updated": "2026-12-13",
           "shortLabel": "Five reorganization executive orders are in force"
         }
@@ -470,7 +448,6 @@
             "NIST set the sunset. NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable public-key cryptography after 2030 and disallows it after 2035."
           ],
           "category": "Post-Quantum Cryptography",
-          "short_label": "Post-quantum: 2030 key exchange; Dec. 19 FAR rule missed",
           "updated": "2026-12-21",
           "shortLabel": "Post-quantum: 2030 key exchange; Dec. 19 FAR rule missed"
         },
@@ -489,7 +466,6 @@
             "Grants differ from contracts. NIH, a grants program rather than a FAR procurement, will not treat applications substantially developed by AI as the applicant’s original ideas."
           ],
           "category": "AI & Proposals",
-          "short_label": "No federal rule bans AI-written proposals",
           "shortLabel": "No federal rule bans AI-written proposals"
         },
         {
@@ -507,7 +483,6 @@
             "The FAR itself is silent on AI. FAR 12.212 still says commercial software is bought under licences customarily provided to the public. A September 18, 2026 proposed rule would replace FAR Subpart 27.4 with DFARS-style data-rights rules; comments closed October 19, 2026."
           ],
           "category": "AI Procurement",
-          "short_label": "Who owns the data, the model and the outputs in AI contracts",
           "shortLabel": "Who owns the data, the model and the outputs in AI contracts"
         },
         {
@@ -525,7 +500,6 @@
             "Capped exit liability. If GSA terminates for cause after written notice and a failure to fix, the contractor owes reasonable decommissioning costs. These are capped at 25% of the affected order and exclude re-procurement costs."
           ],
           "category": "AI Procurement",
-          "short_label": "GSA’s LLM clause overrides your terms of service",
           "shortLabel": "GSA’s LLM clause overrides your terms of service"
         },
         {
@@ -544,7 +518,6 @@
             "Post-quantum FAR proposal due Dec 19. Executive Order 14412 of June 22, 2026, directs the FAR Council, within 180 days of the order (December 19, 2026), to publish a proposed FAR rule requiring covered contractors to comply by December 31, 2030, with NIST FIPS, including FIPS that incorporate post-quantum cryptography algorithms. OMB Memorandum M-26-15 sets a December 31, 2030 objective for agencies’ prioritized migration of cryptographic systems they own or operate, and requires TLS 1.3 or a successor no later than January 2, 2030. That memorandum does not apply to national security systems."
           ],
           "category": "AI Procurement",
-          "short_label": "GSA’s LLM clause and OMB’s 2030 cryptography targets",
           "updated": "2026-12-11",
           "shortLabel": "GSA’s LLM clause and OMB’s 2030 cryptography targets"
         },
@@ -564,7 +537,6 @@
             "Incidental use is out of scope. AI that a contractor uses at its own option, when not required to fulfil the contract, is excluded from M-25-22 and M-26-04."
           ],
           "category": "AI Procurement",
-          "short_label": "Three OMB memos set the terms for selling AI to agencies",
           "shortLabel": "Three OMB memos set the terms for selling AI to agencies"
         }
       ]
@@ -589,7 +561,6 @@
             "Comment and hearing deadlines are January 5. Written comments and requests to appear, with a testimony summary, are due January 5, 2027. Public hearings begin January 25, 2027, at the U.S. International Trade Commission.",
             "These are proposals. No additional duty under these notices is in effect. The notices propose action and request comment."
           ],
-          "short_label": "USTR proposes 301 tariffs on 14 economies",
           "updated": "2026-12-16",
           "shortLabel": "USTR proposes 301 tariffs on 14 economies"
         },
@@ -608,7 +579,6 @@
             "Further extensions remain possible. “The Trade Representative may continue to consider further extensions or additional modifications as appropriate.” U.S. Customs and Border Protection will issue instructions on entry guidance and implementation."
           ],
           "category": "Section 301",
-          "short_label": "USTR extends China 301 exclusions to Jan. 9",
           "shortLabel": "USTR extends China 301 exclusions to Jan. 9"
         },
         {
@@ -626,7 +596,6 @@
             "This notice does not authorize a general “can now do business” conclusion. The opened official texts describe listing, publication, delisting, and the injunction quoted above. They do not, in the pages opened for this report, set out a procurement clause, a contract prohibition, or a statement that contractors may now buy from or sell to the company."
           ],
           "category": "Entity Listing",
-          "short_label": "DoD removes WuXi AppTec from 1260H, without prejudice",
           "updated": "2026-12-16",
           "shortLabel": "DoD removes WuXi AppTec from 1260H, without prejudice"
         },
@@ -644,7 +613,6 @@
             "This notice does not impose duties or publish an exclusion list. It extends the time for findings on actionability and what action, if any, to take. It is a watch item, not an immediate landed-cost change."
           ],
           "category": "Section 301",
-          "short_label": "Vietnam 301 investigation extended; decisions due Feb. 28",
           "shortLabel": "Vietnam 301 investigation extended; decisions due Feb. 28"
         },
         {
@@ -662,7 +630,6 @@
             "More is coming. EO 14415 will require written vetting for financial, foreign-ownership and manufacturing risk on defense supply chains. Its policy is due January 16, 2027."
           ],
           "category": "Supplier Vetting",
-          "short_label": "A prime’s checklist for vetting sub-tier suppliers",
           "shortLabel": "A prime’s checklist for vetting sub-tier suppliers"
         },
         {
@@ -681,7 +648,6 @@
             "DHS PPE rule. DHS issued a final HSAR rule on Make PPE in America Act restrictions, effective October 19, 2026 (91 FR 59066)."
           ],
           "category": "Supply Chain Risk",
-          "short_label": "Defense supply-chain waivers tighten on January 1",
           "shortLabel": "Defense supply-chain waivers tighten on January 1"
         },
         {
@@ -699,7 +665,6 @@
             "Acronis deadline. Agencies must remove Acronis covered articles within 180 calendar days of the order, which is January 27, 2027, unless they obtain an exception."
           ],
           "category": "FASCSA",
-          "short_label": "Two FASCSA orders are public; check SAM every three months",
           "shortLabel": "Two FASCSA orders are public; check SAM every three months"
         },
         {
@@ -717,7 +682,6 @@
             "One upstream rule is already dated. From January 1, 2027, DFARS 252.225-7052 bars covered magnets, tantalum and tungsten that were mined, refined, separated, melted or produced in China, Russia, North Korea or Iran."
           ],
           "category": "Supply-Chain Mapping",
-          "short_label": "EO 14415 mapping policy is due January 16, 2027",
           "shortLabel": "EO 14415 mapping policy is due January 16, 2027"
         },
         {
@@ -735,7 +699,6 @@
             "Overhaul would simplify. A June 23, 2026 proposed rule would move Section 889 into a consolidated FAR Part 40 clause and set a single 72-hour report. It would also say commercial sales, maintenance, testing, warranty work and employees’ personal devices are not individually “use.”"
           ],
           "category": "Section 889",
-          "short_label": "Section 889 due diligence and the one-business-day report",
           "shortLabel": "Section 889 due diligence and the one-business-day report"
         },
         {
@@ -753,7 +716,6 @@
             "No critical items listed yet. FAR 25.105 provides for higher price preferences on critical items and components, but the list is still “[Reserved].”"
           ],
           "category": "Buy American",
-          "short_label": "Buy American content rises to 75% in 2029",
           "shortLabel": "Buy American content rises to 75% in 2029"
         }
       ]
@@ -776,6 +738,7 @@
       {
         "date": "2026-10-19",
         "title": "Comment periods closed on the last four FAR overhaul (RFO) proposed rules",
+        "shortLabel": "RFO proposed-rule comments closed",
         "section": "FAR Overhaul",
         "kind": "Comments closed",
         "status": "passed",
@@ -800,6 +763,7 @@
       {
         "date": "2026-12-11",
         "title": "Funding under the FY2027 continuing resolution (P.L. 119-103) ended at the end of December 11",
+        "shortLabel": "FY2027 CR funding ended Dec 11",
         "section": "Budget & Pipeline",
         "kind": "Funding",
         "status": "passed",
@@ -824,6 +788,7 @@
       {
         "date": "2026-12-19",
         "title": "FAR Council proposed rule on post-quantum cryptography is due (EO 14412 § 6(c))",
+        "shortLabel": "Post-quantum FAR rule was due",
         "section": "AI & Advanced Tech",
         "kind": "Rule due",
         "status": "passed",
@@ -848,6 +813,7 @@
       {
         "date": "2026-12-24",
         "title": "Federal agencies are closed on December 24 by executive order",
+        "shortLabel": "Federal agencies closed Dec 24",
         "section": "Budget & Pipeline",
         "kind": "Agencies closed",
         "status": "today",
@@ -872,6 +838,7 @@
       {
         "date": "2027-01-01",
         "title": "DoD stops issuing most waivers under 10 U.S.C. 4872(c)(1) (EO 14415 § 2)",
+        "shortLabel": "DoD waiver limits take effect",
         "section": "Supply Chain",
         "kind": "Takes effect",
         "status": "upcoming",
@@ -900,6 +867,7 @@
       {
         "date": "2027-01-05",
         "title": "USTR Section 301 excess-capacity proposals: written comments and requests to appear are due",
+        "shortLabel": "USTR 301 tariffs: comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -924,6 +892,7 @@
       {
         "date": "2027-01-07",
         "title": "FASC interim rule listing drone “associated elements” takes effect; comments are due the same day",
+        "shortLabel": "FASC drone rule takes effect",
         "section": "Supply Chain",
         "kind": "Effective + comments",
         "status": "upcoming",
@@ -943,6 +912,7 @@
       {
         "date": "2027-01-09",
         "title": "178 Section 301 China product exclusions run through 11:59 p.m. Eastern",
+        "shortLabel": "China 301 exclusions end",
         "section": "Supply Chain",
         "kind": "Exclusions end",
         "status": "upcoming",
@@ -967,6 +937,7 @@
       {
         "date": "2027-01-15",
         "title": "CBP supply-chain visibility rulemaking (ANPRM): comments due, extended from December 1",
+        "shortLabel": "CBP supply-chain comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -986,6 +957,7 @@
       {
         "date": "2027-01-15",
         "title": "BIS Section 232 investigation of imports of batteries and their derivatives, including battery energy storage systems: comments due",
+        "shortLabel": "BIS battery 232 comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1010,6 +982,7 @@
       {
         "date": "2027-01-16",
         "title": "DoD’s all-tier supply-chain mapping policy and guidance are due (EO 14415 § 3(a))",
+        "shortLabel": "DoD supply-chain mapping due",
         "section": "Supply Chain",
         "kind": "Guidance due",
         "status": "upcoming",
@@ -1034,6 +1007,7 @@
       {
         "date": "2027-01-19",
         "title": "BIS remote-access rule for advanced AI chips: comments due (rule effective since November 19, 2026)",
+        "shortLabel": "BIS AI-chip access comments due",
         "section": "AI & Advanced Tech",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1053,6 +1027,7 @@
       {
         "date": "2027-01-21",
         "title": "BIS DPAS critical-minerals allocation order correction: comments due",
+        "shortLabel": "BIS minerals order comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1072,6 +1047,7 @@
       {
         "date": "2027-01-22",
         "title": "DoD asks industry about the UK Reciprocal Defense Procurement Agreement",
+        "shortLabel": "DoD UK procurement input due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1091,6 +1067,7 @@
       {
         "date": "2027-01-25",
         "title": "Section 301 Committee hearings begin at the U.S. International Trade Commission, 10:00 a.m.",
+        "shortLabel": "Section 301 hearings begin",
         "section": "Supply Chain",
         "kind": "Hearing",
         "status": "upcoming",
@@ -1115,6 +1092,7 @@
       {
         "date": "2027-02-05",
         "title": "State Department ITAR reexport/retransfer exemption and general licenses IFR: comments due",
+        "shortLabel": "ITAR reexport rule comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1134,6 +1112,7 @@
       {
         "date": "2027-02-08",
         "title": "DoD profit-policy request for information: comments due",
+        "shortLabel": "DoD profit-policy comments due",
         "section": "FAR Overhaul",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1153,6 +1132,7 @@
       {
         "date": "2027-02-08",
         "title": "FAR information collection on implementing FASCSA orders: comments due",
+        "shortLabel": "FAR FASCSA data comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1177,6 +1157,7 @@
       {
         "date": "2027-02-10",
         "title": "MAS Refresh 34: accept the mass modification no later than 90 days after it is issued",
+        "shortLabel": "MAS Refresh 34 acceptance due",
         "section": "FAR Overhaul",
         "kind": "Earliest date",
         "status": "upcoming",
@@ -1201,6 +1182,7 @@
       {
         "date": "2027-02-16",
         "title": "BIS rule on critical quantum and semiconductor technologies: comments due (rule effective since December 15, 2026)",
+        "shortLabel": "BIS quantum rule comments due",
         "section": "AI & Advanced Tech",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1220,6 +1202,7 @@
       {
         "date": "2027-02-19",
         "title": "BIS Combined Space Reform interim final rule (EAR): comments due",
+        "shortLabel": "BIS space rule comments due",
         "section": "Supply Chain",
         "kind": "Comments due",
         "status": "upcoming",
@@ -1244,6 +1227,7 @@
       {
         "date": "2027-02-20",
         "title": "SBA revised SBIR/STTR commercialization minimum performance standard takes effect",
+        "shortLabel": "SBA SBIR standard takes effect",
         "section": "Budget & Pipeline",
         "kind": "Rule effective",
         "status": "upcoming",
@@ -1263,6 +1247,7 @@
       {
         "date": "2027-02-28",
         "title": "USTR must decide the Vietnam intellectual-property Section 301 investigation “no later than” this date",
+        "shortLabel": "USTR Vietnam 301 decision due",
         "section": "Supply Chain",
         "kind": "Decision due",
         "status": "upcoming",
@@ -1287,6 +1272,7 @@
       {
         "date": "2027-03-19",
         "title": "The further CR, H.R. 1520, funds other federal agencies through this date",
+        "shortLabel": "H.R. 1520 funding runs through",
         "section": "Budget & Pipeline",
         "kind": "Funding",
         "status": "upcoming",
@@ -1320,6 +1306,7 @@
       {
         "date": "2027-03-19",
         "title": "FAR Council proposed rule on contractor vulnerability disclosure programs is due (EO 14412 § 6(d))",
+        "shortLabel": "Vulnerability disclosure rule due",
         "section": "Cyber & Compliance",
         "kind": "Rule due",
         "status": "upcoming",
@@ -1344,6 +1331,7 @@
       {
         "date": "2027-09-30",
         "title": "GSA phases out the voluntary HACS Incident Response subgroup at the end of Fiscal Year 2027",
+        "shortLabel": "GSA HACS subgroup phases out",
         "section": "FAR Overhaul",
         "kind": "Phase-out",
         "status": "upcoming",

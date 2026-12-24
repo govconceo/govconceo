@@ -13,7 +13,12 @@ Writes:
 Rules:
   * Report entries keep their original `date` (the report's publish date).
     A report with a dated "Update, <date>" box gets `updated` (latest update date).
-  * `shortLabel` comes from src/ticker-headlines.json.
+  * `shortLabel` comes from src/ticker-headlines.json. It is the only label key:
+    any legacy `short_label` key is dropped, and the build fails if `short_label`
+    appears anywhere in the output.
+  * Each deadline item gets `shortLabel` from src/deadline-short-labels.json
+    (keyed by "<date>|<full title>"). The build fails if an item has no label, a label
+    is longer than 48 characters or 7 words, or a key matches no entry.
   * Descriptions come from each report's own meta description (minus "Not legal advice.").
     Dated update notes live in src/feed-updates.json and are appended as
     "Update, <Mon D>: ..." sentences. Nothing is cut by length, and the build fails
@@ -125,6 +130,7 @@ def build_reports(feed: dict, updates: dict, labels: dict) -> list[dict]:
             r["dek"] = desc
             if slug not in labels:
                 problems.append(f"no short label for {slug}")
+            r.pop("short_label", None)
             r["shortLabel"] = labels.get(slug, "")
             if meta["updates"]:
                 r["updated"] = meta["updates"][-1].isoformat()
@@ -159,7 +165,7 @@ def build_rss(feed: dict, old_rss: str, build_date: dt.date) -> str:
 
 
 # ---------------------------------------------------------------- deadlines
-def parse_deadlines(as_of: dt.date) -> dict:
+def parse_deadlines(as_of: dt.date, dl_labels: dict) -> dict:
     t = (ROOT / "deadlines.html").read_text()
     lc = re.search(r"<strong>Last checked:</strong> <time datetime=\"([^\"]+)\"", t).group(1)
     counts = re.search(r"· (\d+) upcoming, (\d+) passed", t)
@@ -193,9 +199,11 @@ def parse_deadlines(as_of: dt.date) -> dict:
         todo_m = re.search(r'<p class="dl-todo">(.*?)</p>', b, re.S)
         note_m = re.search(r'<p class="dl-note">(.*?)</p>', b, re.S)
         todo = re.sub(r"^What to do:\s*", "", text_of(todo_m.group(1))) if todo_m else ""
+        title = text_of(re.search(r'<h3 class="dl-title">(.*?)</h3>', b, re.S).group(1))
         items.append({
             "date": date,
-            "title": text_of(re.search(r'<h3 class="dl-title">(.*?)</h3>', b, re.S).group(1)),
+            "title": title,
+            "shortLabel": dl_labels.get(f"{date}|{title}", ""),
             "section": sec,
             "kind": H.unescape(kind_m.group(1)) if kind_m else "",
             "status": status,
@@ -290,7 +298,8 @@ def main() -> int:
     updates = json.loads((ROOT / "src/feed-updates.json").read_text())["updates"]
     problems = build_reports(feed, updates, labels)
     feed["date"] = a.date
-    dl = parse_deadlines(as_of)
+    dl_labels = json.loads((ROOT / "src/deadline-short-labels.json").read_text())["labels"]
+    dl = parse_deadlines(as_of, dl_labels)
     feed["deadlines"] = dl
 
     # validation
@@ -301,6 +310,20 @@ def main() -> int:
             if not r.get("shortLabel"):
                 problems.append(f"missing shortLabel: {r['url']}")
     n_reports = sum(len(s["reports"]) for s in feed["sections"])
+    used = set()
+    for it in dl["items"]:
+        key = f"{it['date']}|{it['title']}"
+        used.add(key)
+        lab = it.get("shortLabel", "")
+        if not lab:
+            problems.append(f"missing deadline shortLabel: {key}")
+        elif len(lab) > 48 or len(lab.split()) > 7:
+            problems.append(f"deadline shortLabel too long ({len(lab)} chars, {len(lab.split())} words): {lab}")
+    for key in dl_labels:
+        if key not in used:
+            problems.append(f"deadline label key matches no entry: {key}")
+    if '"short_label"' in json.dumps(feed, ensure_ascii=False) or '"short_label"' in json.dumps(dl, ensure_ascii=False):
+        problems.append("legacy short_label key present in output")
 
     rss = build_rss(feed, (ROOT / "feed.xml").read_text(), as_of)
     outputs = {
