@@ -617,3 +617,48 @@ main {
     display: none;
   }
 }
+
+/* Dec 24 pre-demo: section nav fits on one line from 1024px up (no horizontal scrollbar),
+   wraps onto two lines from 640px to 1023px. */
+@media (min-width: 640px) {
+  .site-nav-desktop .site-nav-links {
+    gap: 0.5rem;
+    padding-inline: 0.75rem;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+  }
+  .site-nav-desktop .nav-sec::before {
+    margin-right: 0.3rem;
+    width: 0.45rem;
+    height: 0.45rem;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .site-nav-desktop .site-nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 0.35rem;
+    overflow-x: visible;
+  }
+}
+
+
+.site-ticker-label a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.site-ticker-label a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-ticker-label a:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+.site-ticker-item.is-passed {
+  opacity: 0.7;
+}

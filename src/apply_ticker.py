@@ -1,11 +1,25 @@
 #!/usr/bin/env python3
-"""Rewrite the latest-reports ticker link text from src/ticker-headlines.json.
+"""Rebuild the site ticker on every HTML page from the upcoming deadlines.
 
-Does not change report H1s, cards, the RSS/JSON feeds, Open Graph tags, or the sidebar.
-Run from the site root: python3 src/apply_ticker.py
+The ticker shows the next deadlines from assets/deadlines.json (status "today" or
+"upcoming"), each as "<shortLabel> · <Mon D> · <N days>" and linking to deadlines.html.
+The day counts are baked in for the build date, and assets/site-nav.js recomputes them
+in the browser from each item's data-date, so they never go stale.
+
+The second (loop) copy of the list is aria-hidden="true" and its links carry
+tabindex="-1", so screen readers and keyboard users meet each item only once.
+
+Run from the site root:
+    python3 src/apply_ticker.py [--date YYYY-MM-DD] [--count 8] [--check]
+
+--check reports pages whose ticker differs from what would be written, without writing.
+Report headlines, cards and feeds are not touched. src/ticker-headlines.json is still
+the source of the report shortLabel values in the feeds.
 """
 from __future__ import annotations
 
+import argparse
+import datetime as dt
 import html as H
 import json
 import re
@@ -13,64 +27,111 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "src" / "ticker-headlines.json"
+DEADLINES = ROOT / "assets" / "deadlines.json"
+MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
-ITEM_RE = re.compile(
-    r'<li class="site-ticker-item">\s*'
-    r'<a href="(?P<href>[^"]+)"(?P<attrs>[^>]*)>'
-    r"(?P<text>.*?)"
-    r"</a>",
+TICKER_RE = re.compile(
+    r'(?P<indent>[ \t]*)<div class="site-ticker"[^\n]*\n(?P<body>.*?)\n(?P=indent)</div>\n',
     re.S,
 )
 
 
-def slug_from_href(href: str) -> str:
-    name = href.rsplit("/", 1)[-1]
-    if name.endswith(".html"):
-        name = name[:-5]
-    return name
+def count_text(days: int) -> str:
+    if days < 0:
+        return "Passed"
+    if days == 0:
+        return "Due today"
+    return "1 day" if days == 1 else f"{days} days"
+
+
+def pick(deadlines: dict, as_of: dt.date, count: int) -> list[dict]:
+    items = [i for i in deadlines["items"] if dt.date.fromisoformat(i["date"]) >= as_of]
+    items.sort(key=lambda i: i["date"])
+    return items[:count]
+
+
+def render_list(items: list[dict], as_of: dt.date, prefix: str, dup: bool) -> str:
+    lines = []
+    if dup:
+        lines.append('        <ul class="site-ticker-list site-ticker-dup" aria-hidden="true">')
+    else:
+        lines.append('        <ul class="site-ticker-list">')
+    for it in items:
+        d = dt.date.fromisoformat(it["date"])
+        days = (d - as_of).days
+        label = it.get("shortLabel") or it["title"]
+        tab = ' tabindex="-1"' if dup else ""
+        lines += [
+            f'            <li class="site-ticker-item" data-date="{it["date"]}">',
+            f'                <a href="{prefix}deadlines.html" title="{H.escape(it["title"], quote=True)}"{tab}>'
+            f'{H.escape(label)} · <time datetime="{it["date"]}">{MON[d.month - 1]} {d.day}</time>'
+            f' · <span class="site-ticker-count">{count_text(days)}</span></a>',
+            "            </li>",
+        ]
+    lines.append("        </ul>")
+    return "\n".join(lines)
+
+
+def render_ticker(items: list[dict], as_of: dt.date, prefix: str, indent: str) -> str:
+    body = "\n".join([
+        '<div class="site-ticker" role="region" aria-label="Upcoming deadlines">',
+        f'    <p class="site-ticker-label"><a href="{prefix}deadlines.html">Deadlines</a></p>',
+        '    <div class="site-ticker-viewport">',
+        '        <div class="site-ticker-track">',
+        render_list(items, as_of, prefix, False),
+        render_list(items, as_of, prefix, True),
+        "        </div>",
+        "    </div>",
+        "</div>",
+    ])
+    return "\n".join(indent + line if line else line for line in body.split("\n")) + "\n"
 
 
 def main() -> int:
-    headlines = json.loads(DATA.read_text())["headlines"]
-    changed = 0
-    missing: set[str] = set()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", help="build date YYYY-MM-DD (default: as_of in assets/deadlines.json)")
+    ap.add_argument("--count", type=int, default=8, help="number of deadlines in the ticker")
+    ap.add_argument("--check", action="store_true", help="report stale tickers without writing")
+    a = ap.parse_args()
+
+    deadlines = json.loads(DEADLINES.read_text())
+    as_of = dt.date.fromisoformat(a.date or deadlines["as_of"])
+    items = pick(deadlines, as_of, a.count)
+    missing = [i["title"] for i in items if not i.get("shortLabel")]
+    if missing:
+        print("PROBLEMS: deadlines without shortLabel:", missing)
+        return 1
+
+    stale, pages = [], 0
     for path in sorted(ROOT.rglob("*.html")):
-        if "node_modules" in path.parts:
+        if "node_modules" in path.parts or ".git" in path.parts:
             continue
         text = path.read_text()
         if 'class="site-ticker"' not in text:
             continue
-
-        def repl(m: re.Match) -> str:
-            slug = slug_from_href(m.group("href"))
-            headline = headlines.get(slug)
-            if not headline:
-                missing.add(slug)
-                return m.group(0)
-            full = H.unescape(re.sub(r"\s+", " ", m.group("text")).strip())
-            attrs = m.group("attrs")
-            title_attr = f' title="{H.escape(full, quote=True)}"'
-            if re.search(r'\stitle="', attrs):
-                attrs = re.sub(r'\stitle="[^"]*"', title_attr, attrs, count=1)
-            else:
-                attrs = title_attr + attrs
-            return (
-                f'<li class="site-ticker-item">\n                    '
-                f'<a href="{m.group("href")}"{attrs}>{H.escape(headline)}</a>'
-            )
-
-        new, n = ITEM_RE.subn(repl, text)
-        if n == 0:
-            raise SystemExit(f"no ticker items in {path}")
+        pages += 1
+        prefix = "../" * (len(path.relative_to(ROOT).parts) - 1)
+        m0 = TICKER_RE.search(text)
+        if m0 and 'class="sticky' in m0.group("body"):
+            print(f"PROBLEMS: ticker match ran past the ticker in {path.relative_to(ROOT)}")
+            return 1
+        new, n = TICKER_RE.subn(lambda m: render_ticker(items, as_of, prefix, m.group("indent")), text, count=1)
+        if n != 1:
+            print(f"PROBLEMS: could not find the ticker block in {path.relative_to(ROOT)}")
+            return 1
         if new != text:
-            path.write_text(new)
-            changed += 1
-            print(f"updated {path.relative_to(ROOT)} ({n} links)")
+            stale.append(str(path.relative_to(ROOT)))
+            if not a.check:
+                path.write_text(new)
 
-    if missing:
-        raise SystemExit(f"missing ticker headlines for: {sorted(missing)}")
-    print(f"done, {changed} HTML files updated")
+    print(f"ticker: {len(items)} deadlines from {as_of.isoformat()}; pages {pages}")
+    for it in items:
+        d = dt.date.fromisoformat(it["date"])
+        print(f"  {it['shortLabel']} · {MON[d.month - 1]} {d.day} · {count_text((d - as_of).days)}")
+    if a.check:
+        print("stale tickers:", stale or "none")
+        return 1 if stale else 0
+    print(f"updated {len(stale)} HTML files")
     return 0
 
 

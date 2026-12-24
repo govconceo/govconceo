@@ -437,12 +437,12 @@
           "headline": "Post-Quantum Deadlines Are Set: 2030 for Key Exchange, 2031 for Signatures, and a FAR Rule Due by December 19",
           "date": "2026-10-29",
           "url": "reports/2026-10-29-post-quantum-2030-readiness.html",
-          "dek": "A contractor rule is coming. Executive Order 14412 directs the FAR Council to propose, within 180 days of June 22, 2026 (by December 19, 2026), a rule requiring covered contractors to comply with NIST FIPS, including PQC standards, by December 31, 2030. ”Covered contractor” is not yet defined. Update, Dec 21: the December 19, 2026 deadline for the FAR Council post-quantum proposed rule passed without a rule published in the Federal Register or posted on public inspection, as of December 21, 2026.",
+          "dek": "A contractor rule is coming. Executive Order 14412 directs the FAR Council to propose, within 180 days of June 22, 2026 (by December 19, 2026), a rule requiring covered contractors to comply with NIST FIPS, including PQC standards, by December 31, 2030. “Covered contractor” is not yet defined. Update, Dec 21: the December 19, 2026 deadline for the FAR Council post-quantum proposed rule passed without a rule published in the Federal Register or posted on public inspection, as of December 21, 2026.",
           "wordCount": 1660,
           "readingMinutes": 9,
           "takeaways": [
             "A contractor rule is coming. Executive Order 14412 directs the FAR Council to propose, within 180 days of June 22, 2026 (by December 19, 2026), a rule requiring covered contractors to comply with NIST FIPS, including PQC standards, by December 31, 2030.",
-            "”Covered contractor” is not yet defined. The order does not define the term. The proposed rule will decide who is in scope. A Federal Register searched on October 29, 2026 found no such proposed rule yet.",
+            "“Covered contractor” is not yet defined. The order does not define the term. The proposed rule will decide who is in scope. A Federal Register searched on October 29, 2026 found no such proposed rule yet.",
             "Agency deadlines drive purchases now. High value assets and high impact systems must use PQC for key establishment by December 31, 2030, and for digital signatures by December 31, 2031. National security systems are excluded from this part of the order.",
             "Buy-side rules already apply. OMB M-26-15 tells agencies that product requirements in CISA’s listed categories should include PQC integration. CISA says agencies should buy only PQC-capable products in categories where they are widely available.",
             "NIST set the sunset. NIST IR 8547 (final, October 2026) deprecates quantum-vulnerable public-key cryptography after 2030 and disallows it after 2035."

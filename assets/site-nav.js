@@ -165,3 +165,28 @@
   window.addEventListener("resize", syncScrollPadding);
   window.addEventListener("hashchange", function () { alignHash(false); });
 })();
+
+/* Upcoming-deadlines ticker: recompute each "N days" count from the item's
+   data-date in the visitor's local calendar, so the baked-in counts never go
+   stale. Without this script the counts baked in at build time are shown. */
+(function () {
+  "use strict";
+  function updateTickerCounts() {
+    var items = document.querySelectorAll(".site-ticker-item[data-date]");
+    if (!items.length) return;
+    var now = new Date();
+    var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    for (var i = 0; i < items.length; i++) {
+      var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(items[i].getAttribute("data-date") || "");
+      var out = items[i].querySelector(".site-ticker-count");
+      if (!m || !out) continue;
+      var days = Math.round((Date.UTC(+m[1], +m[2] - 1, +m[3]) - today) / 86400000);
+      var text = days < 0 ? "Passed" : days === 0 ? "Due today" : days === 1 ? "1 day" : days + " days";
+      if (out.textContent !== text) out.textContent = text;
+      if (days < 0) items[i].classList.add("is-passed");
+      else items[i].classList.remove("is-passed");
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", updateTickerCounts);
+  else updateTickerCounts();
+})();

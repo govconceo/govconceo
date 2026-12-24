@@ -25,7 +25,13 @@ Rules:
     if any description ends inside a clause or section number (FAR 52., GSAR 552.,
     P.L., U.S., No., Sec., DFARS 252., ...).
   * Deadlines are read from deadlines.html, so the feeds always match the page.
+  * A closing curly quote used as an opening quote (”Word) is turned into “Word
+    in feed descriptions and takeaways.
   * --check builds in memory and reports whether the files on disk are current.
+    It also checks the deadline ticker on every page (src/apply_ticker.py --check)
+    and every report card on index.html and sections/*.html: the card date must equal
+    the report's publish date in the feed, the description must be present and not
+    end mid-sentence, and no text may open a quote with a closing curly quote.
 """
 from __future__ import annotations
 
@@ -34,6 +40,7 @@ import datetime as dt
 import html as H
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -107,6 +114,13 @@ def rfc822(d: dt.date) -> str:
     return d.strftime("%a, %d %b %Y") + " 00:00:00 +0000"
 
 
+OPEN_QUOTE = re.compile(r"(^|[\s(\[{])”(?=\w)")
+
+
+def fix_open_quotes(s: str) -> str:
+    return OPEN_QUOTE.sub(r"\1“", s)
+
+
 def base_dek(slug: str, meta: dict, current: str) -> str:
     """Keep the description already in the feed unless it is missing or ends mid-sentence;
     in that case use the report page's meta description."""
@@ -127,7 +141,9 @@ def build_reports(feed: dict, updates: dict, labels: dict) -> list[dict]:
                 if f"Update, {u['label']}:" in desc:
                     continue
                 desc = f"{desc} Update, {u['label']}: {u['text']}"
-            r["dek"] = desc
+            r["dek"] = fix_open_quotes(desc)
+            if isinstance(r.get("takeaways"), list):
+                r["takeaways"] = [fix_open_quotes(x) if isinstance(x, str) else x for x in r["takeaways"]]
             if slug not in labels:
                 problems.append(f"no short label for {slug}")
             r.pop("short_label", None)
@@ -284,6 +300,56 @@ def build_ics(dl: dict, stamp: dt.date) -> str:
     return "\r\n".join(folded) + "\r\n"
 
 
+# ---------------------------------------------------------------- card consistency
+CARD_PAGES = ["index.html"] + sorted(str(p.relative_to(ROOT)) for p in (ROOT / "sections").glob("*.html"))
+CARD_P = re.compile(r'<p class="font-sans text-\[15px\][^"]*">(.*?)</p>', re.S)
+
+
+def check_cards(feed: dict) -> tuple[list[str], int]:
+    reports = {r["url"]: r for s in feed["sections"] for r in s["reports"]}
+    problems, count, seen = [], 0, set()
+    for page in CARD_PAGES:
+        t = (ROOT / page).read_text()
+        for art in re.findall(r"<article\b.*?</article>", t, re.S):
+            h = re.search(r"<h[23][^>]*>(.*?)</h[23]>", art, re.S)
+            href = re.search(r'href="([^"]+)"', h.group(1)) if h else None
+            if not href or "reports/" not in href.group(1):
+                continue
+            url = href.group(1).replace("../", "")
+            count += 1
+            seen.add(url)
+            r = reports.get(url)
+            if not r:
+                problems.append(f"{page}: card links to a report not in the feed: {url}")
+                continue
+            where = f"{page}: {url}"
+            tm = re.search(r'<time class="text-slate-700" datetime="([^"]+)"', art)
+            if not tm or tm.group(1) != r["date"]:
+                problems.append(f"{where}: card date {tm.group(1) if tm else None} != publish date {r['date']}")
+            upd = re.search(r'Updated <time datetime="([^"]+)"', art)
+            if (upd.group(1) if upd else None) != r.get("updated"):
+                problems.append(f"{where}: card Updated badge {upd.group(1) if upd else None} != feed updated {r.get('updated')}")
+            pm = CARD_P.search(art)
+            desc = text_of(pm.group(1)) if pm else ""
+            if not desc:
+                problems.append(f"{where}: card description is empty")
+            elif ends_mid_sentence(desc):
+                problems.append(f"{where}: card description ends mid-sentence: ...{desc[-50:]}")
+            head = text_of(h.group(1))
+            for label, txt in (("description", desc), ("headline", head)):
+                if OPEN_QUOTE.search(txt):
+                    problems.append(f"{where}: card {label} opens a quote with a closing curly quote")
+            m = re.match(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4}):", desc)
+            if m and m.group(1) in MON:
+                dd = dt.date(int(m.group(3)), MON.index(m.group(1)) + 1, int(m.group(2))).isoformat()
+                if dd != r["date"]:
+                    problems.append(f"{where}: card description starts with {m.group(0)} but publish date is {r['date']}")
+    for url in sorted(set(reports) - seen):
+        problems.append(f"report has no card on index.html or section pages: {url}")
+    return problems, count
+
+
+
 # ---------------------------------------------------------------- main
 def main() -> int:
     ap = argparse.ArgumentParser()
@@ -325,6 +391,14 @@ def main() -> int:
     if '"short_label"' in json.dumps(feed, ensure_ascii=False) or '"short_label"' in json.dumps(dl, ensure_ascii=False):
         problems.append("legacy short_label key present in output")
 
+    card_problems, card_count = check_cards(feed)
+    problems += card_problems
+    ticker = subprocess.run([sys.executable, str(ROOT / "src/apply_ticker.py"), "--date", a.date, "--check"],
+                            capture_output=True, text=True)
+    if ticker.returncode != 0:
+        problems.append("ticker is stale or invalid; run: python3 src/apply_ticker.py --date " + a.date
+                        + " | " + (ticker.stdout + ticker.stderr).strip().replace("\n", " | ")[:300])
+
     rss = build_rss(feed, (ROOT / "feed.xml").read_text(), as_of)
     outputs = {
         feed_path: json.dumps(feed, indent=2, ensure_ascii=False) + "\n",
@@ -337,7 +411,7 @@ def main() -> int:
         print("PROBLEMS:")
         for p in problems:
             print("  -", p)
-    print(f"reports {n_reports}; deadlines {dl['counts']}")
+    print(f"reports {n_reports}; deadlines {dl['counts']}; cards checked {card_count}")
     if a.check:
         print("stale:", stale or "none")
         return 1 if (stale or problems) else 0
