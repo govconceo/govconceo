@@ -1,7 +1,7 @@
 {
   "_comment": "Short ticker headlines (about 40–60 characters) for the latest-reports ticker. Full titles stay on report pages, cards, the feed, and Open Graph tags. apply_ticker.py reads this file and rewrites only the ticker link text on every page. Add a ticker_headline when publishing a new report so it is ready if the report enters the ticker.",
   "headlines": {
-    "2026-11-12-section-301-china-exclusion-extensions": "USTR extends 178 China 301 exclusions through Jan. 9",
+    "2026-11-12-section-301-china-exclusion-extensions": "USTR extends China 301 exclusions to Jan. 9",
     "2026-11-12-wuxi-apptec-1260h-delisting": "DoD removes WuXi AppTec from 1260H, without prejudice",
     "2026-11-12-hud-reorganization": "HUD will reorganize, with an OCPO early-acquisition hub",
     "2026-11-12-vietnam-section-301-investigation-extended": "Vietnam 301 investigation extended; decisions due Feb. 28",
@@ -35,9 +35,9 @@
     "2026-11-10-fy2027-continuing-resolution": "CR signed Dec. 12; funding now runs to Mar. 19",
     "2026-11-10-how-continuing-resolutions-work": "How continuing resolutions work, and what they do to awards",
     "2026-11-10-supply-chain-due-diligence": "Defense supply-chain waivers tighten on January 1",
-    "2026-11-16-gsa-mas-refresh-34": "GSA issues MAS Refresh 34; accept the mass mod in 90 days",
-    "2026-12-11-section-301-excess-capacity-proposals": "USTR proposes 301 tariffs on 14 economies; comments Jan. 5",
-    "2026-12-11-eo-14439-contractor-congressional-requests": "EO 14439: contractors must report congressional requests",
-    "2026-12-14-hr-1520-stopgap-march-19-contractors": "Stopgap signed: 10 bills on CR to Mar. 19, 2 full-year"
+    "2026-11-16-gsa-mas-refresh-34": "GSA MAS Refresh 34: 20-year limit removed",
+    "2026-12-11-section-301-excess-capacity-proposals": "USTR proposes 301 tariffs on 14 economies",
+    "2026-12-11-eo-14439-contractor-congressional-requests": "EO 14439: report congressional requests",
+    "2026-12-14-hr-1520-stopgap-march-19-contractors": "Stopgap signed: funding runs to Mar. 19"
   }
 }
