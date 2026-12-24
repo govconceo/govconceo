@@ -1,0 +1,32 @@
+{
+  "_comment": "Dated update notes appended to report descriptions in assets/summary-feed.json and feed.xml by src/build_feeds.py. Each note restates the report's own dated 'Update, <date>' box. Add a note here whenever an 'Update, <date>' box is added to a report.",
+  "updates": {
+    "2026-10-13-agency-reorganizations-and-contract-impact": [
+      {"date": "2026-12-13", "label": "Dec 13", "text": "the President signed H.R. 1520, the further continuing resolution, on December 12, 2026; it funds other federal agencies through March 19, 2027."}
+    ],
+    "2026-10-24-year-end-q4-spending": [
+      {"date": "2026-12-13", "label": "Dec 13", "text": "the President signed H.R. 1520, the further continuing resolution, on December 12, 2026; it funds other federal agencies through March 19, 2027."}
+    ],
+    "2026-10-28-defense-vs-civilian-fy2027-request": [
+      {"date": "2026-12-17", "label": "Dec 17", "text": "H.R. 1520 is now Public Law 119-163, dated December 12, 2026."}
+    ],
+    "2026-10-29-post-quantum-2030-readiness": [
+      {"date": "2026-12-21", "label": "Dec 21", "text": "the December 19, 2026 deadline for the FAR Council post-quantum proposed rule passed without a rule published in the Federal Register or posted on public inspection, as of December 21, 2026."}
+    ],
+    "2026-11-07-rfo-part-by-part-tracker": [
+      {"date": "2026-12-11", "label": "Dec 11", "text": "still 8 of 12 proposed rules; no new Revolutionary FAR Overhaul proposed rule and no final rule were found in the Federal Register as of December 11, 2026."}
+    ],
+    "2026-11-10-ai-procurement-rules": [
+      {"date": "2026-12-11", "label": "Dec 11", "text": "the FAR post-quantum proposed rule directed by EO 14412, due by December 19, 2026, had not been published in the Federal Register as of December 11, 2026."}
+    ],
+    "2026-11-10-cmmc-phase-2-suspended": [
+      {"date": "2026-12-11", "label": "Dec 11", "text": "CMMC Phase 2 is still suspended; the DoD CIO CMMC page, opened December 11, 2026, says all Phase I self-assessment requirements remain firmly in place."}
+    ],
+    "2026-11-10-fy2027-continuing-resolution": [
+      {"date": "2026-12-14", "label": "Dec 14", "text": "GovConCEO published a separate report on the signed law, H.R. 1520."}
+    ],
+    "2026-11-10-how-continuing-resolutions-work": [
+      {"date": "2026-12-13", "label": "Dec 13", "text": "the President signed H.R. 1520 on December 12, 2026; it funds other federal agencies through March 19, 2027."}
+    ]
+  }
+}

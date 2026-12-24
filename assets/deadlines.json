@@ -1,0 +1,608 @@
+{
+  "title": "GovConCEO Federal Contractor Deadlines Tracker",
+  "url": "deadlines.html",
+  "last_checked": "2026-12-24",
+  "as_of": "2026-12-24",
+  "counts": {
+    "total": 26,
+    "upcoming": 22,
+    "today": 1,
+    "passed": 3,
+    "page_label": "23 upcoming, 3 passed"
+  },
+  "status_rule": "passed = date before as_of; today = date equals as_of; upcoming = date after as_of. The page label counts today's entries as upcoming.",
+  "items": [
+    {
+      "date": "2026-10-19",
+      "title": "Comment periods closed on the last four FAR overhaul (RFO) proposed rules",
+      "section": "FAR Overhaul",
+      "kind": "Comments closed",
+      "status": "passed",
+      "what_to_do": "No RFO proposed-rule comment window is open now. Watch for final rules.",
+      "note": "The first four RFO proposed rules closed July 23, 2026. No new RFO proposed rule or final rule was found in the Federal Register for November 17 to December 12, 2026.",
+      "source_url": "https://www.federalregister.gov/d/2026-19162",
+      "sources": [
+        {
+          "title": "Federal Register, FR Doc. 2026-19162 (Parts 8, 12, 13, 15, 38, 44, 51)",
+          "url": "https://www.federalregister.gov/d/2026-19162",
+          "date": "2026-09-18"
+        }
+      ],
+      "related_report_url": "reports/2026-11-07-rfo-part-by-part-tracker.html",
+      "related_reports": [
+        {
+          "title": "RFO Part-by-Part Tracker",
+          "url": "reports/2026-11-07-rfo-part-by-part-tracker.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Funding under the FY2027 continuing resolution (P.L. 119-103) ended at the end of December 11",
+      "section": "Budget & Pipeline",
+      "kind": "Funding",
+      "status": "passed",
+      "what_to_do": "The replacement CR, H.R. 1520, was signed December 12. Plan against the March 19, 2027 end date.",
+      "note": "The Senate passed H.R. 1520, 82 to 14, on December 11 (Record Vote 305). The President signed it on December 12. See the March 19 entry.",
+      "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+      "sources": [
+        {
+          "title": "Congress.gov, H.R. 1520 summary and actions",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+          "date": "2026-12-11"
+        }
+      ],
+      "related_report_url": "reports/2026-11-10-fy2027-continuing-resolution.html",
+      "related_reports": [
+        {
+          "title": "FY2027 Continuing Resolution",
+          "url": "reports/2026-11-10-fy2027-continuing-resolution.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "FAR Council proposed rule on post-quantum cryptography is due (EO 14412 § 6(c))",
+      "section": "AI & Advanced Tech",
+      "kind": "Rule due",
+      "status": "passed",
+      "what_to_do": "Inventory your cryptography now and watch the Federal Register for a late proposed rule. The rule is to require covered contractors to meet NIST FIPS, including post-quantum algorithms, by Dec 31, 2030.",
+      "note": "The 180-day deadline passed on Saturday, December 19, 2026, without a proposed rule published in the Federal Register or posted on public inspection as of our December 21 check. The order does not define “covered contractors.”",
+      "source_url": "https://www.federalregister.gov/d/2026-12909",
+      "sources": [
+        {
+          "title": "Federal Register, EO 14412, 91 FR 38483",
+          "url": "https://www.federalregister.gov/d/2026-12909",
+          "date": "2026-06-25"
+        }
+      ],
+      "related_report_url": "reports/2026-10-29-post-quantum-2030-readiness.html",
+      "related_reports": [
+        {
+          "title": "Post-Quantum Deadlines Are Set",
+          "url": "reports/2026-10-29-post-quantum-2030-readiness.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Federal agencies are closed on December 24 by executive order",
+      "section": "Budget & Pipeline",
+      "kind": "Agencies closed",
+      "status": "today",
+      "what_to_do": "Expect most contracting offices to be closed. If a proposal, deliverable or response is due December 24, ask the contracting officer in writing whether the date stands.",
+      "note": "Agency heads may keep some offices open and require some employees to report “for reasons of national security, defense, or other public need” (Sec. 2). The order does not mention solicitation or contract due dates.",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+      "sources": [
+        {
+          "title": "The White House, Executive Order, “Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026”",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "federalregister.gov",
+          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+          "date": "2026-12-17"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-01",
+      "title": "DoD stops issuing most waivers under 10 U.S.C. 4872(c)(1) (EO 14415 § 2)",
+      "section": "Supply Chain",
+      "kind": "Takes effect",
+      "status": "upcoming",
+      "what_to_do": "If you depend on a waiver for restricted covered materials, get a formal mitigation plan accepted by DoD before this date.",
+      "note": "The order allows waivers after January 1 only where the prime or subcontractor submits a mitigation plan that DoD accepts.",
+      "source_url": "https://www.federalregister.gov/d/2026-15003",
+      "sources": [
+        {
+          "title": "Federal Register, EO 14415, 91 FR 46693",
+          "url": "https://www.federalregister.gov/d/2026-15003",
+          "date": "2026-07-23"
+        }
+      ],
+      "related_report_url": "reports/2026-11-10-supply-chain-due-diligence.html",
+      "related_reports": [
+        {
+          "title": "Defense Supply-Chain Waivers Tighten on January 1",
+          "url": "reports/2026-11-10-supply-chain-due-diligence.html"
+        },
+        {
+          "title": "EO 14415’s Bill-of-Materials Mandate",
+          "url": "reports/2026-10-23-eo-14415-bom-mapping.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "title": "USTR Section 301 excess-capacity proposals: written comments and requests to appear are due",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "File product-specific comments, or a hearing request with a testimony summary, in USTR’s portal (dockets USTR-2026-0278 for China, -0740 for Vietnam, -0741 for requests to appear).",
+      "note": "Applies to 14 economies. The China and Vietnam notices were checked line by line; docket numbers for the other 12 are in our report.",
+      "source_url": "https://www.federalregister.gov/d/2026-24549",
+      "sources": [
+        {
+          "title": "Federal Register, USTR notice, 91 FR 78284 (FR Doc. 2026-24549)",
+          "url": "https://www.federalregister.gov/d/2026-24549",
+          "date": "2026-12-03"
+        }
+      ],
+      "related_report_url": "reports/2026-12-11-section-301-excess-capacity-proposals.html",
+      "related_reports": [
+        {
+          "title": "USTR Proposes Section 301 Tariffs on 14 Economies",
+          "url": "reports/2026-12-11-section-301-excess-capacity-proposals.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "title": "FASC interim rule listing drone “associated elements” takes effect; comments are due the same day",
+      "section": "Supply Chain",
+      "kind": "Effective + comments",
+      "status": "upcoming",
+      "what_to_do": "Check the drones and components you sell or operate against the new list of covered elements, and comment by this date if the list affects you.",
+      "note": "American Security Drone Act of 2023; RIN 0348-AB93. Comments go to regulations.gov or MBX.OMB.FASC@omb.eop.gov.",
+      "source_url": "https://www.federalregister.gov/d/2026-24845",
+      "sources": [
+        {
+          "title": "Federal Register, FASC interim rule, 91 FR 80111",
+          "url": "https://www.federalregister.gov/d/2026-24845",
+          "date": "2026-12-08"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-09",
+      "title": "178 Section 301 China product exclusions run through 11:59 p.m. Eastern",
+      "section": "Supply Chain",
+      "kind": "Exclusions end",
+      "status": "upcoming",
+      "what_to_do": "List which China imports rely on an exclusion. Entries after the end date are not covered unless USTR extends again.",
+      "note": "The notice also says the exclusions are extended “until January 10, 2027.” The annexes and the DATES line use 11:59 p.m. Eastern on January 9.",
+      "source_url": "https://www.federalregister.gov/d/2026-22925",
+      "sources": [
+        {
+          "title": "Federal Register, USTR notice, FR Doc. 2026-22925",
+          "url": "https://www.federalregister.gov/d/2026-22925",
+          "date": "2026-11-10"
+        }
+      ],
+      "related_report_url": "reports/2026-11-12-section-301-china-exclusion-extensions.html",
+      "related_reports": [
+        {
+          "title": "USTR Extends All 178 Current Section 301 China Product Exclusions",
+          "url": "reports/2026-11-12-section-301-china-exclusion-extensions.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "title": "CBP supply-chain visibility rulemaking (ANPRM): comments due, extended from December 1",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "Importers: tell CBP what party and foreign-export-document data it can reasonably require.",
+      "note": "Advance notice of proposed rulemaking, docket USCBP-2026-1058. The comment period was extended 45 days.",
+      "source_url": "https://www.federalregister.gov/d/2026-24149",
+      "sources": [
+        {
+          "title": "Federal Register, CBP notice, 91 FR 76652 (FR Doc. 2026-24149)",
+          "url": "https://www.federalregister.gov/d/2026-24149",
+          "date": "2026-11-27"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-15",
+      "title": "BIS Section 232 investigation of imports of batteries and their derivatives, including battery energy storage systems: comments due",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "If you buy or supply batteries, battery energy storage systems, or their parts and components for federal work, assess your exposure to a possible Section 232 tariff and consider commenting on regulations.gov (docket BIS-2026-0199).",
+      "note": "Extended to January 15, 2027. A BIS notice posted on Federal Register public inspection on Dec 23, 2026, and scheduled to publish on Dec 29, 2026, extends the comment period. It says comments “must be received by January 15, 2027.” The original notice published Dec 16, 2026 (91 FR 82999) set January 6, 2027. BIS docket 261210-0014.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+      "sources": [
+        {
+          "title": "Federal Register, BIS notice (FR Doc. 2026-25552, 91 FR 82999)",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Federal Register public inspection, BIS extension of comment period (FR Doc. 2026-26454)",
+          "url": "https://www.federalregister.gov/public-inspection/2026-26454/request-for-comments-section-232-national-security-investigation-of-imports-of-batteries-and-their",
+          "date": "2026-12-23"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-16",
+      "title": "DoD’s all-tier supply-chain mapping policy and guidance are due (EO 14415 § 3(a))",
+      "section": "Supply Chain",
+      "kind": "Guidance due",
+      "status": "upcoming",
+      "what_to_do": "Start mapping your critical supply chains, from raw materials to the end item, at every tier before DoD’s guidance arrives.",
+      "note": "Day 180 after the July 20, 2026 order, counted by us. The duty is the Secretary’s. Implementing regulations are due 90 days after the policy is complete.",
+      "source_url": "https://www.federalregister.gov/d/2026-15003",
+      "sources": [
+        {
+          "title": "Federal Register, EO 14415, 91 FR 46693",
+          "url": "https://www.federalregister.gov/d/2026-15003",
+          "date": "2026-07-23"
+        }
+      ],
+      "related_report_url": "reports/2026-10-23-eo-14415-bom-mapping.html",
+      "related_reports": [
+        {
+          "title": "EO 14415’s Bill-of-Materials Mandate",
+          "url": "reports/2026-10-23-eo-14415-bom-mapping.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "title": "BIS remote-access rule for advanced AI chips: comments due (rule effective since November 19, 2026)",
+      "section": "AI & Advanced Tech",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "If you buy or provide AI compute or advanced chips through overseas data centers, check the new license requirement and file comments.",
+      "note": "Interim final rule, RIN 0694-AK50, docket BIS-2026-0628.",
+      "source_url": "https://www.federalregister.gov/d/2026-23529",
+      "sources": [
+        {
+          "title": "Federal Register, BIS interim final rule, 91 FR 74970",
+          "url": "https://www.federalregister.gov/d/2026-23529",
+          "date": "2026-11-19"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-21",
+      "title": "BIS DPAS critical-minerals allocation order correction: comments due",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "Check whether your supply chain handles end-of-life lithium-ion batteries or battery scrap covered as “black mass,” and submit comments on regulations.gov (docket BIS-2026-0364, RIN 0694-AK51).",
+      "note": "This correction to BIS’s temporary final rule (effective January 5 through August 27, 2027) clarifies that covered “black mass” includes whole end-of-life lithium-ion batteries as well as processed battery scrap, expands the data required for DPAS license requests, and asks whether additional sales requirements are needed for national defense.",
+      "source_url": "https://www.federalregister.gov/d/2026-26073",
+      "sources": [
+        {
+          "title": "Federal Register, BIS Temporary Final Rule Correction, 91 FR 84479",
+          "url": "https://www.federalregister.gov/d/2026-26073",
+          "date": "2026-12-22"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-22",
+      "title": "DoD asks industry about the UK Reciprocal Defense Procurement Agreement",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "If you have bid on UK Ministry of Defence work, email DoD your experience with transparency, fairness, and reciprocity.",
+      "note": "DoD is considering renewing the agreement, which affects qualifying-country treatment under DFARS 225.003.",
+      "source_url": "https://www.federalregister.gov/d/2026-25065",
+      "sources": [
+        {
+          "title": "Federal Register, DARS notice, 91 FR 80975",
+          "url": "https://www.federalregister.gov/d/2026-25065",
+          "date": "2026-12-10"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-01-25",
+      "title": "Section 301 Committee hearings begin at the U.S. International Trade Commission, 10:00 a.m.",
+      "section": "Supply Chain",
+      "kind": "Hearing",
+      "status": "upcoming",
+      "what_to_do": "Requests to appear must be in by January 5. Plan testimony, or watch for the hearing schedule.",
+      "note": "500 E Street SW, Washington, DC 20436. The notice says hearings continue “as appropriate.”",
+      "source_url": "https://www.federalregister.gov/d/2026-24549",
+      "sources": [
+        {
+          "title": "Federal Register, USTR notice, 91 FR 78284 (FR Doc. 2026-24549)",
+          "url": "https://www.federalregister.gov/d/2026-24549",
+          "date": "2026-12-03"
+        }
+      ],
+      "related_report_url": "reports/2026-12-11-section-301-excess-capacity-proposals.html",
+      "related_reports": [
+        {
+          "title": "USTR Proposes Section 301 Tariffs on 14 Economies",
+          "url": "reports/2026-12-11-section-301-excess-capacity-proposals.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "title": "State Department ITAR reexport/retransfer exemption and general licenses IFR: comments due",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "Defense exporters and primes with foreign supply-chain partners should review the revised ITAR reexport/retransfer exemptions and new General License framework before the February 22, 2027 effective date, and submit comments on regulations.gov (docket DOS-2026-1354) or via email with RIN 1400-AG37.",
+      "note": "Issued under EO 14268 and EO 14383 to speed transfers of U.S.-origin defense articles and services with allied partners and codify a permanent ITAR General License framework.",
+      "source_url": "https://www.federalregister.gov/d/2026-26072",
+      "sources": [
+        {
+          "title": "Federal Register, State Department IFR, 91 FR 84504",
+          "url": "https://www.federalregister.gov/d/2026-26072",
+          "date": "2026-12-22"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-02-08",
+      "title": "DoD profit-policy request for information: comments due",
+      "section": "FAR Overhaul",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "Answer DoD’s questions on modernizing profit and fee policy, through regulations.gov or by email.",
+      "note": "Docket DARS-2026-0661. DoD asks for public information only, with no proprietary data.",
+      "source_url": "https://www.federalregister.gov/d/2026-25087",
+      "sources": [
+        {
+          "title": "Federal Register, DARS RFI, 91 FR 80973",
+          "url": "https://www.federalregister.gov/d/2026-25087",
+          "date": "2026-12-10"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-02-08",
+      "title": "FAR information collection on implementing FASCSA orders: comments due",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "Review the burden estimate for reporting under FASCSA orders and comment if it understates your effort.",
+      "note": "Paperwork Reduction Act notice (extension) from OFPP, DoD, GSA and NASA.",
+      "source_url": "https://www.federalregister.gov/d/2026-25112",
+      "sources": [
+        {
+          "title": "Federal Register, OFPP/DoD/GSA/NASA notice, 91 FR 80990",
+          "url": "https://www.federalregister.gov/d/2026-25112",
+          "date": "2026-12-10"
+        }
+      ],
+      "related_report_url": "reports/2026-10-30-fascsa-orders-explained.html",
+      "related_reports": [
+        {
+          "title": "FASCSA Exclusion Orders Explained",
+          "url": "reports/2026-10-30-fascsa-orders-explained.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "title": "MAS Refresh 34: accept the mass modification no later than 90 days after it is issued",
+      "section": "FAR Overhaul",
+      "kind": "Earliest date",
+      "status": "upcoming",
+      "what_to_do": "Open the Refresh 34 modification on your MAS contract and calendar day 90 from its own issue date.",
+      "note": "The SF30 prints no calendar date. Counting 90 days from November 12, 2026, the SF30’s creation date, gives February 10, 2027. The clock runs from when your modification was issued, so your date may be later.",
+      "source_url": "https://sws.gsa.gov/sws-search/viewSolDocument.do?method=view&solNum=NDdRU01EMjBSMDAwMQ==&solRefresh=MzQ=&solDoc=MDkwMDI5YjQ4ZWJmMDc0ZQ==",
+      "sources": [
+        {
+          "title": "GSA SF30 attachment, Refresh 0034, solicitation 47QSMD20R0001",
+          "url": "https://sws.gsa.gov/sws-search/viewSolDocument.do?method=view&solNum=NDdRU01EMjBSMDAwMQ==&solRefresh=MzQ=&solDoc=MDkwMDI5YjQ4ZWJmMDc0ZQ==",
+          "date": "2026-11-12"
+        }
+      ],
+      "related_report_url": "reports/2026-11-16-gsa-mas-refresh-34.html",
+      "related_reports": [
+        {
+          "title": "GSA Issues MAS Refresh 34",
+          "url": "reports/2026-11-16-gsa-mas-refresh-34.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "title": "BIS rule on critical quantum and semiconductor technologies: comments due (rule effective since December 15, 2026)",
+      "section": "AI & Advanced Tech",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "If you export, reexport or transfer large-scale helium refrigeration systems, Cryo-ECAD software, ultra-stable resonator cavities, or backside power delivery (BSPD) software and technology, including releases to foreign-national staff, check classification now. The worldwide license requirement is already in effect.",
+      "note": "Interim final rule, RIN 0694-AK17, docket BIS-2026-0265. Adds four new ECCNs and revises four. Deemed exports of the covered technology and of Cryo-ECAD software are excluded unless the person’s most recent citizenship or permanent residency is in Country Group D:1 or D:5. Shipments en route on December 15 may proceed if completed by January 14, 2027.",
+      "source_url": "https://www.federalregister.gov/d/2026-25447",
+      "sources": [
+        {
+          "title": "Federal Register, BIS interim final rule, 91 FR 82664",
+          "url": "https://www.federalregister.gov/d/2026-25447",
+          "date": "2026-12-15"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-02-19",
+      "title": "BIS Combined Space Reform interim final rule (EAR): comments due",
+      "section": "Supply Chain",
+      "kind": "Comments due",
+      "status": "upcoming",
+      "what_to_do": "Review whether your space-sector hardware, software or Artemis and NASA program exports shift from ITAR to EAR or qualify for License Exception CSA, and submit comments on regulations.gov.",
+      "note": "Published alongside a companion State Department interim final rule revising ITAR USML Categories IV and XV (91 FR 84354, FR Doc. 2026-25902). Both rules take effect June 1, 2027 (except BIS amendatory instruction 1, effective December 21, 2026).",
+      "source_url": "https://www.federalregister.gov/d/2026-25903",
+      "sources": [
+        {
+          "title": "Federal Register, BIS IFR, 91 FR 84322",
+          "url": "https://www.federalregister.gov/d/2026-25903",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Federal Register, State IFR, 91 FR 84354",
+          "url": "https://www.federalregister.gov/d/2026-25902",
+          "date": "2026-12-21"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-02-20",
+      "title": "SBA revised SBIR/STTR commercialization minimum performance standard takes effect",
+      "section": "Budget & Pipeline",
+      "kind": "Rule effective",
+      "status": "upcoming",
+      "what_to_do": "Small businesses with more than 25 SBIR/STTR Phase II awards in the past five completed fiscal years should verify their non-SBIR/STTR revenue share against the revised benchmark to keep Phase I and Direct-to-Phase II eligibility.",
+      "note": "Supersedes the September 2, 2026 notice (91 FR 56536), withdraws its November 15, 2026 effective date, and takes effect 60 days after December 22, 2026 publication (February 20, 2027), when SBA will publish the standard on SBIR.gov.",
+      "source_url": "https://www.federalregister.gov/d/2026-26068",
+      "sources": [
+        {
+          "title": "Federal Register, SBA Notice, 91 FR 84955",
+          "url": "https://www.federalregister.gov/d/2026-26068",
+          "date": "2026-12-22"
+        }
+      ],
+      "related_report_url": null,
+      "related_reports": []
+    },
+    {
+      "date": "2027-02-28",
+      "title": "USTR must decide the Vietnam intellectual-property Section 301 investigation “no later than” this date",
+      "section": "Supply Chain",
+      "kind": "Decision due",
+      "status": "upcoming",
+      "what_to_do": "If you source from Vietnam, watch for USTR’s determination. It does not impose duties by itself.",
+      "note": "Extended by three months from the original six-month deadline. Separate from the December 3 excess-capacity proposal.",
+      "source_url": "https://www.federalregister.gov/d/2026-22868",
+      "sources": [
+        {
+          "title": "Federal Register, USTR notice, 91 FR 72609 (FR Doc. 2026-22868)",
+          "url": "https://www.federalregister.gov/d/2026-22868",
+          "date": "2026-11-10"
+        }
+      ],
+      "related_report_url": "reports/2026-11-12-vietnam-section-301-investigation-extended.html",
+      "related_reports": [
+        {
+          "title": "USTR Extends the Vietnam Section 301 Investigation",
+          "url": "reports/2026-11-12-vietnam-section-301-investigation-extended.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "title": "The further CR, H.R. 1520, funds other federal agencies through this date",
+      "section": "Budget & Pipeline",
+      "kind": "Funding",
+      "status": "upcoming",
+      "what_to_do": "Plan for the next funding deadline, March 19, 2027, or earlier if full-year bills are enacted first.",
+      "note": "The House passed it 344 to 74 on December 9, and the Senate agreed 82 to 14 on December 11 (Record Vote 305). The White House says the President signed H.R. 1520 into law on December 12, 2026. Congress.gov records it as Public Law 119-163 (signed December 12, 2026; slip-law text not yet posted on govinfo as of December 22, 2026). Funding runs to the earlier of March 19, 2027 or enactment of the applicable regular appropriations act. The law also gives full-year FY2027 funding to the legislative branch, military construction, and veterans affairs.",
+      "source_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "sources": [
+        {
+          "title": "White House, “Congressional Bill H.R. 1520 Signed into Law”",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Congress.gov, H.R. 1520 actions (P.L. 119-163)",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions",
+          "date": "2026-12-12"
+        }
+      ],
+      "related_report_url": "reports/2026-12-14-hr-1520-stopgap-march-19-contractors.html",
+      "related_reports": [
+        {
+          "title": "H.R. 1520 stopgap: what contractors need",
+          "url": "reports/2026-12-14-hr-1520-stopgap-march-19-contractors.html"
+        },
+        {
+          "title": "FY2027 Continuing Resolution",
+          "url": "reports/2026-11-10-fy2027-continuing-resolution.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-19",
+      "title": "FAR Council proposed rule on contractor vulnerability disclosure programs is due (EO 14412 § 6(d))",
+      "section": "Cyber & Compliance",
+      "kind": "Rule due",
+      "status": "upcoming",
+      "what_to_do": "Make sure your vulnerability disclosure policy can take reports of weak or missing encryption.",
+      "note": "Day 270 after the June 22, 2026 order, counted by us. The same day is the deadline for CISA’s cryptographic bill of materials guidance (§ 5(d)).",
+      "source_url": "https://www.federalregister.gov/d/2026-12909",
+      "sources": [
+        {
+          "title": "Federal Register, EO 14412, 91 FR 38483",
+          "url": "https://www.federalregister.gov/d/2026-12909",
+          "date": "2026-06-25"
+        }
+      ],
+      "related_report_url": "reports/2026-10-29-post-quantum-2030-readiness.html",
+      "related_reports": [
+        {
+          "title": "Post-Quantum Deadlines Are Set",
+          "url": "reports/2026-10-29-post-quantum-2030-readiness.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-09-30",
+      "title": "GSA phases out the voluntary HACS Incident Response subgroup at the end of Fiscal Year 2027",
+      "section": "FAR Overhaul",
+      "kind": "Phase-out",
+      "status": "upcoming",
+      "what_to_do": "If you hold the Incident Response subgroup without the IHEM subgroup, ask GSA for IHEM placement before it closes.",
+      "note": "The SF30 says “end of Fiscal Year 2027” without a date. We use September 30, 2027, the last day of the federal fiscal year (31 U.S.C. 1102).",
+      "source_url": "https://sws.gsa.gov/sws-search/viewSolDocument.do?method=view&solNum=NDdRU01EMjBSMDAwMQ==&solRefresh=MzQ=&solDoc=MDkwMDI5YjQ4ZWJmMDc0ZQ==",
+      "sources": [
+        {
+          "title": "GSA SF30 attachment, Refresh 0034, solicitation 47QSMD20R0001",
+          "url": "https://sws.gsa.gov/sws-search/viewSolDocument.do?method=view&solNum=NDdRU01EMjBSMDAwMQ==&solRefresh=MzQ=&solDoc=MDkwMDI5YjQ4ZWJmMDc0ZQ==",
+          "date": "2026-11-12"
+        }
+      ],
+      "related_report_url": "reports/2026-11-16-gsa-mas-refresh-34.html",
+      "related_reports": [
+        {
+          "title": "GSA Issues MAS Refresh 34",
+          "url": "reports/2026-11-16-gsa-mas-refresh-34.html"
+        }
+      ]
+    }
+  ]
+}

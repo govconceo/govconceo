@@ -5,7 +5,7 @@
     <link>https://govconceo.org/</link>
     <description>Reports for U.S. government contractors, sourced to official primary documents. Not legal advice.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://govconceo.org/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>H.R. 1520 Signed: Ten Bills on a CR to March 19, Two Full-Year, New Defense Exceptions</title>
@@ -75,21 +75,21 @@
       <link>https://govconceo.org/reports/2026-11-10-how-continuing-resolutions-work.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-10-how-continuing-resolutions-work.html</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The mechanics of the FY2027 continuing resolution (P.L. 119-103), clause by clause: the funding rate, the new-start ban, the DoD production limits, the &quot;most limited funding action&quot; rule, anomalies, and the FAR tools contracting officers use during a CR.</description>
+      <description>The mechanics of the FY2027 continuing resolution (P.L. 119-103), clause by clause: the funding rate, the new-start ban, the DoD production limits, the "most limited funding action" rule, anomalies, and the FAR tools contracting officers use during a CR. Update, Dec 13: the President signed H.R. 1520 on December 12, 2026; it funds other federal agencies through March 19, 2027.</description>
     </item>
     <item>
       <title>FY2027 Continuing Resolution: Funding Now Runs to March 19, 2027 Under H.R. 1520</title>
       <link>https://govconceo.org/reports/2026-11-10-fy2027-continuing-resolution.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-10-fy2027-continuing-resolution.html</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Nov 10, 2026: FY2027 began on a continuing resolution (P.L. 119-103) that ran through December 11. No regular appropriations act was located. The House passed the FY2027 NDAA 216–212 on July 22. Update, Dec 13: the Senate passed the further CR, H.R. 1520, 82–14 on December 11, and the President signed it on December 12; it funds other federal agencies through March 19, 2027.</description>
+      <description>Nov 10, 2026: FY2027 began on a continuing resolution (P.L. 119-103) that ran through December 11. No regular appropriations act was located. The House passed the FY2027 NDAA 216–212 on July 22. Update, Dec 13: the Senate passed the further CR, H.R. 1520, 82–14 on December 11, and the President signed it on December 12; it funds other federal agencies through March 19, 2027. Update, Dec 14: GovConCEO published a separate report on the signed law, H.R. 1520.</description>
     </item>
     <item>
       <title>RFO Part-by-Part Tracker: 53 FAR Parts, 8 Proposed Rules, 15 Parts Still Waiting</title>
       <link>https://govconceo.org/reports/2026-11-07-rfo-part-by-part-tracker.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-07-rfo-part-by-part-tracker.html</guid>
       <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Where every FAR part stands in the Revolutionary FAR Overhaul as of Nov 7, 2026: model deviation date, latest update, proposed rule, and comment deadline.</description>
+      <description>Where every FAR part stands in the Revolutionary FAR Overhaul as of Nov 7, 2026: model deviation date, latest update, proposed rule, and comment deadline. Update, Dec 11: still 8 of 12 proposed rules; no new Revolutionary FAR Overhaul proposed rule and no final rule were found in the Federal Register as of December 11, 2026.</description>
     </item>
     <item>
       <title>SSP and POA&amp;M: What Assessors Look For, Per NIST 800-171A and the CMMC Rule</title>
@@ -117,7 +117,7 @@
       <link>https://govconceo.org/reports/2026-11-02-subtier-supplier-due-diligence-checklist.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-02-subtier-supplier-due-diligence-checklist.html</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The prime owns subcontractor responsibility. FAR 9.104-4 says prospective primes are generally responsible for determining the responsibility of their prospective subcontractors. A weak subcontractor can affect the Government’s view of the prime. Exclusions check above $45,000. FAR 52.</description>
+      <description>The prime owns subcontractor responsibility. FAR 9.104-4 says prospective primes are generally responsible for determining the responsibility of their prospective subcontractors. A weak subcontractor can affect the Government’s view of the prime. Exclusions check above $45,000. FAR 52.209-6 bars subcontracts above $45,000 with debarred, suspended or proposed-for-debarment firms, other than for COTS items, absent a compelling reason.</description>
     </item>
     <item>
       <title>Revolutionary FAR Overhaul Enters Formal Rulemaking, With No Final Rules Yet</title>
@@ -145,14 +145,14 @@
       <link>https://govconceo.org/reports/2026-10-29-post-quantum-2030-readiness.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-10-29-post-quantum-2030-readiness.html</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <description>A contractor rule is coming. Executive Order 14412 directs the FAR Council to propose, within 180 days of June 22, 2026 (by December 19, 2026), a rule requiring covered contractors to comply with NIST FIPS, including PQC standards, by December 31, 2030. ”Covered contractor” is not yet defined.</description>
+      <description>A contractor rule is coming. Executive Order 14412 directs the FAR Council to propose, within 180 days of June 22, 2026 (by December 19, 2026), a rule requiring covered contractors to comply with NIST FIPS, including PQC standards, by December 31, 2030. ”Covered contractor” is not yet defined. Update, Dec 21: the December 19, 2026 deadline for the FAR Council post-quantum proposed rule passed without a rule published in the Federal Register or posted on public inspection, as of December 21, 2026.</description>
     </item>
     <item>
       <title>Defense vs. Civilian in the FY2027 Request: Defense Up 42.1%, Non-Defense Down 10.0%</title>
       <link>https://govconceo.org/reports/2026-10-28-defense-vs-civilian-fy2027-request.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-10-28-defense-vs-civilian-fy2027-request.html</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Agency-by-agency comparison of the President's FY2027 discretionary request with FY2026 enacted levels, read straight from OMB's Table S-3. Requested numbers are proposals, not appropriations. Not financial advice.</description>
+      <description>Agency-by-agency comparison of the President's FY2027 discretionary request with FY2026 enacted levels, read straight from OMB's Table S-3. Requested numbers are proposals, not appropriations. Not financial advice. Update, Dec 17: H.R. 1520 is now Public Law 119-163, dated December 12, 2026.</description>
     </item>
     <item>
       <title>Bid Protests Under the New FAR: What Changes at the Agency, What Stays at GAO and the Court of Federal Claims</title>
@@ -180,7 +180,7 @@
       <link>https://govconceo.org/reports/2026-10-24-year-end-q4-spending.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-10-24-year-end-q4-spending.html</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Three fiscal years of USAspending contract obligations by month show a growing fourth-quarter surge. This report sets the data next to the rules that shape it: bona fide need, severable-service authority, the Antideficiency Act and DoD's 20 percent limit on the last two months. Narrowed to FY2023–FY2025. Not financial advice.</description>
+      <description>Three fiscal years of USAspending contract obligations by month show a growing fourth-quarter surge. This report sets the data next to the rules that shape it: bona fide need, severable-service authority, the Antideficiency Act and DoD's 20 percent limit on the last two months. Narrowed to FY2023–FY2025. Not financial advice. Update, Dec 13: the President signed H.R. 1520, the further continuing resolution, on December 12, 2026; it funds other federal agencies through March 19, 2027.</description>
     </item>
     <item>
       <title>EO 14415’s Bill-of-Materials Mandate: What Defense Suppliers Must Map, and Which Dates Are Fixed So Far</title>
@@ -208,7 +208,7 @@
       <link>https://govconceo.org/reports/2026-10-20-ai-data-rights.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-10-20-ai-data-rights.html</guid>
       <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Government data stays government. OMB tells agencies to retain rights to federal data and to improvements to it. GSA’s LLM clause states that the Government owns all Government Data, meaning both inputs and outputs, and all Custom Developments. Your model stays yours. Under GSAR 552.</description>
+      <description>Government data stays government. OMB tells agencies to retain rights to federal data and to improvements to it. GSA’s LLM clause states that the Government owns all Government Data, meaning both inputs and outputs, and all Custom Developments. Your model stays yours. Under GSAR 552.239-7001, the contractor keeps ownership of the underlying LLM, base models and Background Data.</description>
     </item>
     <item>
       <title>GSA’s LLM Clause, Line by Line: What GSAR 552.239-7001 Requires and Why It Overrides Your Terms of Service</title>
@@ -222,14 +222,14 @@
       <link>https://govconceo.org/reports/2026-11-10-cmmc-phase-2-suspended.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-10-cmmc-phase-2-suspended.html</guid>
       <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Oct 18, 2026: CMMC Phase 2 is suspended. Only Level 1 and Level 2 self-assessments may be required. NIST SP 800-171 Rev 2 duties under DFARS 252.204-7012 remain in effect.</description>
+      <description>Oct 18, 2026: CMMC Phase 2 is suspended. Only Level 1 and Level 2 self-assessments may be required. NIST SP 800-171 Rev 2 duties under DFARS 252.204-7012 remain in effect. Update, Dec 11: CMMC Phase 2 is still suspended; the DoD CIO CMMC page, opened December 11, 2026, says all Phase I self-assessment requirements remain firmly in place.</description>
     </item>
     <item>
       <title>GSA’s LLM Clause Sets Data-Use Rules; OMB Rescinds a Software Attestation Mandate and Sets 2030 Cryptography Targets</title>
       <link>https://govconceo.org/reports/2026-11-10-ai-procurement-rules.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-11-10-ai-procurement-rules.html</guid>
       <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Oct 17, 2026: GSA’s LLM clause sets data-use and diligence rules. OMB M-26-05 rescinds the governmentwide secure-software attestation mandate. EO 14412 directs a FAR proposed rule by December 19, 2026, with a December 31, 2030 contractor FIPS date.</description>
+      <description>Oct 17, 2026: GSA’s LLM clause sets data-use and diligence rules. OMB M-26-05 rescinds the governmentwide secure-software attestation mandate. EO 14412 directs a FAR proposed rule by December 19, 2026, with a December 31, 2030 contractor FIPS date. Update, Dec 11: the FAR post-quantum proposed rule directed by EO 14412, due by December 19, 2026, had not been published in the Federal Register as of December 11, 2026.</description>
     </item>
     <item>
       <title>DFARS 7012 Incident Reporting: The 72-Hour Clock, the 90-Day Hold, and Day-One Actions</title>
@@ -257,7 +257,7 @@
       <link>https://govconceo.org/reports/2026-10-13-agency-reorganizations-and-contract-impact.html</link>
       <guid isPermaLink="true">https://govconceo.org/reports/2026-10-13-agency-reorganizations-and-contract-impact.html</guid>
       <pubDate>Tue, 13 Oct 2026 00:00:00 +0000</pubDate>
-      <description>What has actually been ordered (EOs 14222, 14240, 14242, 14372, 14402) versus what the FY2027 Budget only proposes (USDA hubs, the U.S. Wildland Fire Service, HHS's Administration for a Healthy America, DHS consolidation, OCTAE to Labor), and what each means for contract scope, buying offices and pricing.</description>
+      <description>What has actually been ordered (EOs 14222, 14240, 14242, 14372, 14402) versus what the FY2027 Budget only proposes (USDA hubs, the U.S. Wildland Fire Service, HHS's Administration for a Healthy America, DHS consolidation, OCTAE to Labor), and what each means for contract scope, buying offices and pricing. Update, Dec 13: the President signed H.R. 1520, the further continuing resolution, on December 12, 2026; it funds other federal agencies through March 19, 2027.</description>
     </item>
     <item>
       <title>Section 889 Due Diligence: The Representation, the One-Business-Day Report and What the FAR Overhaul Would Change</title>

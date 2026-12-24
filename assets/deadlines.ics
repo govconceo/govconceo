@@ -1,0 +1,570 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GovConCEO//Deadlines Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GovConCEO Federal Contractor Deadlines
+X-WR-CALDESC:Deadlines from https://govconceo.org/deadlines.html. Last chec
+ ked 2026-12-24. Not legal advice.
+BEGIN:VEVENT
+UID:2026-10-19-comment-periods-closed-on-the-last-four-far-overha@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Comment periods closed on the last four FAR overhaul (RFO) proposed
+  rules
+DESCRIPTION:What to do: No RFO proposed-rule comment window is open now. Wa
+ tch for final rules.\nThe first four RFO proposed rules closed July 23\, 2
+ 026. No new RFO proposed rule or final rule was found in the Federal Regis
+ ter for November 17 to December 12\, 2026.\nSource: Federal Register\, FR 
+ Doc. 2026-19162 (Parts 8\, 12\, 13\, 15\, 38\, 44\, 51) https://www.federa
+ lregister.gov/d/2026-19162 (2026-09-18)\nOur report: RFO Part-by-Part Trac
+ ker https://govconceo.org/reports/2026-11-07-rfo-part-by-part-tracker.html
+ \nStatus at last check (2026-12-24): passed. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:FAR Overhaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-funding-under-the-fy2027-continuing-resolution-p-l@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Funding under the FY2027 continuing resolution (P.L. 119-103) ended
+  at the end of December 11
+DESCRIPTION:What to do: The replacement CR\, H.R. 1520\, was signed Decembe
+ r 12. Plan against the March 19\, 2027 end date.\nThe Senate passed H.R. 1
+ 520\, 82 to 14\, on December 11 (Record Vote 305). The President signed it
+  on December 12. See the March 19 entry.\nSource: Congress.gov\, H.R. 1520
+  summary and actions https://www.congress.gov/bill/119th-congress/house-bi
+ ll/1520 (2026-12-11)\nOur report: FY2027 Continuing Resolution https://gov
+ conceo.org/reports/2026-11-10-fy2027-continuing-resolution.html\nStatus at
+  last check (2026-12-24): passed. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Budget & Pipeline
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-far-council-proposed-rule-on-post-quantum-cryptogr@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:FAR Council proposed rule on post-quantum cryptography is due (EO 1
+ 4412 § 6(c))
+DESCRIPTION:What to do: Inventory your cryptography now and watch the Feder
+ al Register for a late proposed rule. The rule is to require covered contr
+ actors to meet NIST FIPS\, including post-quantum algorithms\, by Dec 31\,
+  2030.\nThe 180-day deadline passed on Saturday\, December 19\, 2026\, wit
+ hout a proposed rule published in the Federal Register or posted on public
+  inspection as of our December 21 check. The order does not define “cove
+ red contractors.”\nSource: Federal Register\, EO 14412\, 91 FR 38483 htt
+ ps://www.federalregister.gov/d/2026-12909 (2026-06-25)\nOur report: Post-Q
+ uantum Deadlines Are Set https://govconceo.org/reports/2026-10-29-post-qua
+ ntum-2030-readiness.html\nStatus at last check (2026-12-24): passed. Not l
+ egal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:AI & Advanced Tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-federal-agencies-are-closed-on-december-24-by-exec@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Federal agencies are closed on December 24 by executive order
+DESCRIPTION:What to do: Expect most contracting offices to be closed. If a 
+ proposal\, deliverable or response is due December 24\, ask the contractin
+ g officer in writing whether the date stands.\nAgency heads may keep some 
+ offices open and require some employees to report “for reasons of nation
+ al security\, defense\, or other public need” (Sec. 2). The order does n
+ ot mention solicitation or contract due dates.\nSource: The White House\, 
+ Executive Order\, “Providing for the Closing of Executive Departments an
+ d Agencies of the Federal Government on December 24\, 2026” https://www.
+ whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-e
+ xecutive-departments-and-agencies-of-the-federal-government-on-december-24
+ -2026/ (2026-12-11)\nSource: federalregister.gov https://www.federalregist
+ er.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-execut
+ ive-departments-and-agencies-of-the-federal-government-on (2026-12-17)\nSt
+ atus at last check (2026-12-24): today. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Budget & Pipeline
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-dod-stops-issuing-most-waivers-under-10-u-s-c-4872@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:DoD stops issuing most waivers under 10 U.S.C. 4872(c)(1) (EO 14415
+  § 2)
+DESCRIPTION:What to do: If you depend on a waiver for restricted covered ma
+ terials\, get a formal mitigation plan accepted by DoD before this date.\n
+ The order allows waivers after January 1 only where the prime or subcontra
+ ctor submits a mitigation plan that DoD accepts.\nSource: Federal Register
+ \, EO 14415\, 91 FR 46693 https://www.federalregister.gov/d/2026-15003 (20
+ 26-07-23)\nOur report: Defense Supply-Chain Waivers Tighten on January 1 h
+ ttps://govconceo.org/reports/2026-11-10-supply-chain-due-diligence.html\nO
+ ur report: EO 14415’s Bill-of-Materials Mandate https://govconceo.org/re
+ ports/2026-10-23-eo-14415-bom-mapping.html\nStatus at last check (2026-12-
+ 24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-ustr-section-301-excess-capacity-proposals-written@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:USTR Section 301 excess-capacity proposals: written comments and re
+ quests to appear are due
+DESCRIPTION:What to do: File product-specific comments\, or a hearing reque
+ st with a testimony summary\, in USTR’s portal (dockets USTR-2026-0278 f
+ or China\, -0740 for Vietnam\, -0741 for requests to appear).\nApplies to 
+ 14 economies. The China and Vietnam notices were checked line by line\; do
+ cket numbers for the other 12 are in our report.\nSource: Federal Register
+ \, USTR notice\, 91 FR 78284 (FR Doc. 2026-24549) https://www.federalregis
+ ter.gov/d/2026-24549 (2026-12-03)\nOur report: USTR Proposes Section 301 T
+ ariffs on 14 Economies https://govconceo.org/reports/2026-12-11-section-30
+ 1-excess-capacity-proposals.html\nStatus at last check (2026-12-24): upcom
+ ing. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-fasc-interim-rule-listing-drone-associated-element@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:FASC interim rule listing drone “associated elements” takes eff
+ ect\; comments are due the same day
+DESCRIPTION:What to do: Check the drones and components you sell or operate
+  against the new list of covered elements\, and comment by this date if th
+ e list affects you.\nAmerican Security Drone Act of 2023\; RIN 0348-AB93. 
+ Comments go to regulations.gov or MBX.OMB.FASC@omb.eop.gov.\nSource: Feder
+ al Register\, FASC interim rule\, 91 FR 80111 https://www.federalregister.
+ gov/d/2026-24845 (2026-12-08)\nStatus at last check (2026-12-24): upcoming
+ . Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-178-section-301-china-product-exclusions-run-throu@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:178 Section 301 China product exclusions run through 11:59 p.m. Eas
+ tern
+DESCRIPTION:What to do: List which China imports rely on an exclusion. Entr
+ ies after the end date are not covered unless USTR extends again.\nThe not
+ ice also says the exclusions are extended “until January 10\, 2027.” T
+ he annexes and the DATES line use 11:59 p.m. Eastern on January 9.\nSource
+ : Federal Register\, USTR notice\, FR Doc. 2026-22925 https://www.federalr
+ egister.gov/d/2026-22925 (2026-11-10)\nOur report: USTR Extends All 178 Cu
+ rrent Section 301 China Product Exclusions https://govconceo.org/reports/2
+ 026-11-12-section-301-china-exclusion-extensions.html\nStatus at last chec
+ k (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-cbp-supply-chain-visibility-rulemaking-anprm-comme@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:CBP supply-chain visibility rulemaking (ANPRM): comments due\, exte
+ nded from December 1
+DESCRIPTION:What to do: Importers: tell CBP what party and foreign-export-d
+ ocument data it can reasonably require.\nAdvance notice of proposed rulema
+ king\, docket USCBP-2026-1058. The comment period was extended 45 days.\nS
+ ource: Federal Register\, CBP notice\, 91 FR 76652 (FR Doc. 2026-24149) ht
+ tps://www.federalregister.gov/d/2026-24149 (2026-11-27)\nStatus at last ch
+ eck (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-bis-section-232-investigation-of-imports-of-batter@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:BIS Section 232 investigation of imports of batteries and their der
+ ivatives\, including battery energy storage systems: comments due
+DESCRIPTION:What to do: If you buy or supply batteries\, battery energy sto
+ rage systems\, or their parts and components for federal work\, assess you
+ r exposure to a possible Section 232 tariff and consider commenting on reg
+ ulations.gov (docket BIS-2026-0199).\nExtended to January 15\, 2027. A BIS
+  notice posted on Federal Register public inspection on Dec 23\, 2026\, an
+ d scheduled to publish on Dec 29\, 2026\, extends the comment period. It s
+ ays comments “must be received by January 15\, 2027.” The original not
+ ice published Dec 16\, 2026 (91 FR 82999) set January 6\, 2027. BIS docket
+  261210-0014.\nSource: Federal Register\, BIS notice (FR Doc. 2026-25552\,
+  91 FR 82999) https://www.federalregister.gov/documents/2026/12/16/2026-25
+ 552/notice-of-request-for-public-comments-on-section-232-national-security
+ -investigation-of-imports-of (2026-12-16)\nSource: Federal Register public
+  inspection\, BIS extension of comment period (FR Doc. 2026-26454) https:/
+ /www.federalregister.gov/public-inspection/2026-26454/request-for-comments
+ -section-232-national-security-investigation-of-imports-of-batteries-and-t
+ heir (2026-12-23)\nStatus at last check (2026-12-24): upcoming. Not legal 
+ advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-dod-s-all-tier-supply-chain-mapping-policy-and-gui@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:DoD’s all-tier supply-chain mapping policy and guidance are due (
+ EO 14415 § 3(a))
+DESCRIPTION:What to do: Start mapping your critical supply chains\, from ra
+ w materials to the end item\, at every tier before DoD’s guidance arrive
+ s.\nDay 180 after the July 20\, 2026 order\, counted by us. The duty is th
+ e Secretary’s. Implementing regulations are due 90 days after the policy
+  is complete.\nSource: Federal Register\, EO 14415\, 91 FR 46693 https://w
+ ww.federalregister.gov/d/2026-15003 (2026-07-23)\nOur report: EO 14415’s
+  Bill-of-Materials Mandate https://govconceo.org/reports/2026-10-23-eo-144
+ 15-bom-mapping.html\nStatus at last check (2026-12-24): upcoming. Not lega
+ l advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-bis-remote-access-rule-for-advanced-ai-chips-comme@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:BIS remote-access rule for advanced AI chips: comments due (rule ef
+ fective since November 19\, 2026)
+DESCRIPTION:What to do: If you buy or provide AI compute or advanced chips 
+ through overseas data centers\, check the new license requirement and file
+  comments.\nInterim final rule\, RIN 0694-AK50\, docket BIS-2026-0628.\nSo
+ urce: Federal Register\, BIS interim final rule\, 91 FR 74970 https://www.
+ federalregister.gov/d/2026-23529 (2026-11-19)\nStatus at last check (2026-
+ 12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:AI & Advanced Tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-bis-dpas-critical-minerals-allocation-order-correc@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:BIS DPAS critical-minerals allocation order correction: comments du
+ e
+DESCRIPTION:What to do: Check whether your supply chain handles end-of-life
+  lithium-ion batteries or battery scrap covered as “black mass\,” and 
+ submit comments on regulations.gov (docket BIS-2026-0364\, RIN 0694-AK51).
+ \nThis correction to BIS’s temporary final rule (effective January 5 thr
+ ough August 27\, 2027) clarifies that covered “black mass” includes wh
+ ole end-of-life lithium-ion batteries as well as processed battery scrap\,
+  expands the data required for DPAS license requests\, and asks whether ad
+ ditional sales requirements are needed for national defense.\nSource: Fede
+ ral Register\, BIS Temporary Final Rule Correction\, 91 FR 84479 https://w
+ ww.federalregister.gov/d/2026-26073 (2026-12-22)\nStatus at last check (20
+ 26-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-dod-asks-industry-about-the-uk-reciprocal-defense-@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:DoD asks industry about the UK Reciprocal Defense Procurement Agree
+ ment
+DESCRIPTION:What to do: If you have bid on UK Ministry of Defence work\, em
+ ail DoD your experience with transparency\, fairness\, and reciprocity.\nD
+ oD is considering renewing the agreement\, which affects qualifying-countr
+ y treatment under DFARS 225.003.\nSource: Federal Register\, DARS notice\,
+  91 FR 80975 https://www.federalregister.gov/d/2026-25065 (2026-12-10)\nSt
+ atus at last check (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-25-section-301-committee-hearings-begin-at-the-u-s-in@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Section 301 Committee hearings begin at the U.S. International Trad
+ e Commission\, 10:00 a.m.
+DESCRIPTION:What to do: Requests to appear must be in by January 5. Plan te
+ stimony\, or watch for the hearing schedule.\n500 E Street SW\, Washington
+ \, DC 20436. The notice says hearings continue “as appropriate.”\nSour
+ ce: Federal Register\, USTR notice\, 91 FR 78284 (FR Doc. 2026-24549) http
+ s://www.federalregister.gov/d/2026-24549 (2026-12-03)\nOur report: USTR Pr
+ oposes Section 301 Tariffs on 14 Economies https://govconceo.org/reports/2
+ 026-12-11-section-301-excess-capacity-proposals.html\nStatus at last check
+  (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-state-department-itar-reexport-retransfer-exemptio@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:State Department ITAR reexport/retransfer exemption and general lic
+ enses IFR: comments due
+DESCRIPTION:What to do: Defense exporters and primes with foreign supply-ch
+ ain partners should review the revised ITAR reexport/retransfer exemptions
+  and new General License framework before the February 22\, 2027 effective
+  date\, and submit comments on regulations.gov (docket DOS-2026-1354) or v
+ ia email with RIN 1400-AG37.\nIssued under EO 14268 and EO 14383 to speed 
+ transfers of U.S.-origin defense articles and services with allied partner
+ s and codify a permanent ITAR General License framework.\nSource: Federal 
+ Register\, State Department IFR\, 91 FR 84504 https://www.federalregister.
+ gov/d/2026-26072 (2026-12-22)\nStatus at last check (2026-12-24): upcoming
+ . Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-dod-profit-policy-request-for-information-comments@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:DoD profit-policy request for information: comments due
+DESCRIPTION:What to do: Answer DoD’s questions on modernizing profit and 
+ fee policy\, through regulations.gov or by email.\nDocket DARS-2026-0661. 
+ DoD asks for public information only\, with no proprietary data.\nSource: 
+ Federal Register\, DARS RFI\, 91 FR 80973 https://www.federalregister.gov/
+ d/2026-25087 (2026-12-10)\nStatus at last check (2026-12-24): upcoming. No
+ t legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:FAR Overhaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-far-information-collection-on-implementing-fascsa-@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:FAR information collection on implementing FASCSA orders: comments 
+ due
+DESCRIPTION:What to do: Review the burden estimate for reporting under FASC
+ SA orders and comment if it understates your effort.\nPaperwork Reduction 
+ Act notice (extension) from OFPP\, DoD\, GSA and NASA.\nSource: Federal Re
+ gister\, OFPP/DoD/GSA/NASA notice\, 91 FR 80990 https://www.federalregiste
+ r.gov/d/2026-25112 (2026-12-10)\nOur report: FASCSA Exclusion Orders Expla
+ ined https://govconceo.org/reports/2026-10-30-fascsa-orders-explained.html
+ \nStatus at last check (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-mas-refresh-34-accept-the-mass-modification-no-lat@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:MAS Refresh 34: accept the mass modification no later than 90 days 
+ after it is issued
+DESCRIPTION:What to do: Open the Refresh 34 modification on your MAS contra
+ ct and calendar day 90 from its own issue date.\nThe SF30 prints no calend
+ ar date. Counting 90 days from November 12\, 2026\, the SF30’s creation 
+ date\, gives February 10\, 2027. The clock runs from when your modificatio
+ n was issued\, so your date may be later.\nSource: GSA SF30 attachment\, R
+ efresh 0034\, solicitation 47QSMD20R0001 https://sws.gsa.gov/sws-search/vi
+ ewSolDocument.do?method=view&solNum=NDdRU01EMjBSMDAwMQ==&solRefresh=MzQ=&s
+ olDoc=MDkwMDI5YjQ4ZWJmMDc0ZQ== (2026-11-12)\nOur report: GSA Issues MAS Re
+ fresh 34 https://govconceo.org/reports/2026-11-16-gsa-mas-refresh-34.html\
+ nStatus at last check (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:FAR Overhaul
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-16-bis-rule-on-critical-quantum-and-semiconductor-tec@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:BIS rule on critical quantum and semiconductor technologies: commen
+ ts due (rule effective since December 15\, 2026)
+DESCRIPTION:What to do: If you export\, reexport or transfer large-scale he
+ lium refrigeration systems\, Cryo-ECAD software\, ultra-stable resonator c
+ avities\, or backside power delivery (BSPD) software and technology\, incl
+ uding releases to foreign-national staff\, check classification now. The w
+ orldwide license requirement is already in effect.\nInterim final rule\, R
+ IN 0694-AK17\, docket BIS-2026-0265. Adds four new ECCNs and revises four.
+  Deemed exports of the covered technology and of Cryo-ECAD software are ex
+ cluded unless the person’s most recent citizenship or permanent residenc
+ y is in Country Group D:1 or D:5. Shipments en route on December 15 may pr
+ oceed if completed by January 14\, 2027.\nSource: Federal Register\, BIS i
+ nterim final rule\, 91 FR 82664 https://www.federalregister.gov/d/2026-254
+ 47 (2026-12-15)\nStatus at last check (2026-12-24): upcoming. Not legal ad
+ vice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:AI & Advanced Tech
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-bis-combined-space-reform-interim-final-rule-ear-c@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:BIS Combined Space Reform interim final rule (EAR): comments due
+DESCRIPTION:What to do: Review whether your space-sector hardware\, softwar
+ e or Artemis and NASA program exports shift from ITAR to EAR or qualify fo
+ r License Exception CSA\, and submit comments on regulations.gov.\nPublish
+ ed alongside a companion State Department interim final rule revising ITAR
+  USML Categories IV and XV (91 FR 84354\, FR Doc. 2026-25902). Both rules 
+ take effect June 1\, 2027 (except BIS amendatory instruction 1\, effective
+  December 21\, 2026).\nSource: Federal Register\, BIS IFR\, 91 FR 84322 ht
+ tps://www.federalregister.gov/d/2026-25903 (2026-12-21)\nSource: Federal R
+ egister\, State IFR\, 91 FR 84354 https://www.federalregister.gov/d/2026-2
+ 5902 (2026-12-21)\nStatus at last check (2026-12-24): upcoming. Not legal 
+ advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-sba-revised-sbir-sttr-commercialization-minimum-pe@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:SBA revised SBIR/STTR commercialization minimum performance standar
+ d takes effect
+DESCRIPTION:What to do: Small businesses with more than 25 SBIR/STTR Phase 
+ II awards in the past five completed fiscal years should verify their non-
+ SBIR/STTR revenue share against the revised benchmark to keep Phase I and 
+ Direct-to-Phase II eligibility.\nSupersedes the September 2\, 2026 notice 
+ (91 FR 56536)\, withdraws its November 15\, 2026 effective date\, and take
+ s effect 60 days after December 22\, 2026 publication (February 20\, 2027)
+ \, when SBA will publish the standard on SBIR.gov.\nSource: Federal Regist
+ er\, SBA Notice\, 91 FR 84955 https://www.federalregister.gov/d/2026-26068
+  (2026-12-22)\nStatus at last check (2026-12-24): upcoming. Not legal advi
+ ce.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Budget & Pipeline
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-ustr-must-decide-the-vietnam-intellectual-property@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:USTR must decide the Vietnam intellectual-property Section 301 inve
+ stigation “no later than” this date
+DESCRIPTION:What to do: If you source from Vietnam\, watch for USTR’s det
+ ermination. It does not impose duties by itself.\nExtended by three months
+  from the original six-month deadline. Separate from the December 3 excess
+ -capacity proposal.\nSource: Federal Register\, USTR notice\, 91 FR 72609 
+ (FR Doc. 2026-22868) https://www.federalregister.gov/d/2026-22868 (2026-11
+ -10)\nOur report: USTR Extends the Vietnam Section 301 Investigation https
+ ://govconceo.org/reports/2026-11-12-vietnam-section-301-investigation-exte
+ nded.html\nStatus at last check (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Supply Chain
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-the-further-cr-h-r-1520-funds-other-federal-agenci@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:The further CR\, H.R. 1520\, funds other federal agencies through t
+ his date
+DESCRIPTION:What to do: Plan for the next funding deadline\, March 19\, 202
+ 7\, or earlier if full-year bills are enacted first.\nThe House passed it 
+ 344 to 74 on December 9\, and the Senate agreed 82 to 14 on December 11 (R
+ ecord Vote 305). The White House says the President signed H.R. 1520 into 
+ law on December 12\, 2026. Congress.gov records it as Public Law 119-163 (
+ signed December 12\, 2026\; slip-law text not yet posted on govinfo as of 
+ December 22\, 2026). Funding runs to the earlier of March 19\, 2027 or ena
+ ctment of the applicable regular appropriations act. The law also gives fu
+ ll-year FY2027 funding to the legislative branch\, military construction\,
+  and veterans affairs.\nSource: White House\, “Congressional Bill H.R. 1
+ 520 Signed into Law” https://www.whitehouse.gov/briefings-statements/202
+ 6/12/congressional-bill-h-r-1520-signed-into-law/ (2026-12-12)\nSource: Co
+ ngress.gov\, H.R. 1520 actions (P.L. 119-163) https://www.congress.gov/bil
+ l/119th-congress/house-bill/1520/all-actions (2026-12-12)\nOur report: H.R
+ . 1520 stopgap: what contractors need https://govconceo.org/reports/2026-1
+ 2-14-hr-1520-stopgap-march-19-contractors.html\nOur report: FY2027 Continu
+ ing Resolution https://govconceo.org/reports/2026-11-10-fy2027-continuing-
+ resolution.html\nStatus at last check (2026-12-24): upcoming. Not legal ad
+ vice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Budget & Pipeline
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-far-council-proposed-rule-on-contractor-vulnerabil@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:FAR Council proposed rule on contractor vulnerability disclosure pr
+ ograms is due (EO 14412 § 6(d))
+DESCRIPTION:What to do: Make sure your vulnerability disclosure policy can 
+ take reports of weak or missing encryption.\nDay 270 after the June 22\, 2
+ 026 order\, counted by us. The same day is the deadline for CISA’s crypt
+ ographic bill of materials guidance (§ 5(d)).\nSource: Federal Register\,
+  EO 14412\, 91 FR 38483 https://www.federalregister.gov/d/2026-12909 (2026
+ -06-25)\nOur report: Post-Quantum Deadlines Are Set https://govconceo.org/
+ reports/2026-10-29-post-quantum-2030-readiness.html\nStatus at last check 
+ (2026-12-24): upcoming. Not legal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:Cyber & Compliance
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-30-gsa-phases-out-the-voluntary-hacs-incident-respons@govconceo
+ .org
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:GSA phases out the voluntary HACS Incident Response subgroup at the
+  end of Fiscal Year 2027
+DESCRIPTION:What to do: If you hold the Incident Response subgroup without 
+ the IHEM subgroup\, ask GSA for IHEM placement before it closes.\nThe SF30
+  says “end of Fiscal Year 2027” without a date. We use September 30\, 
+ 2027\, the last day of the federal fiscal year (31 U.S.C. 1102).\nSource: 
+ GSA SF30 attachment\, Refresh 0034\, solicitation 47QSMD20R0001 https://sw
+ s.gsa.gov/sws-search/viewSolDocument.do?method=view&solNum=NDdRU01EMjBSMDA
+ wMQ==&solRefresh=MzQ=&solDoc=MDkwMDI5YjQ4ZWJmMDc0ZQ== (2026-11-12)\nOur re
+ port: GSA Issues MAS Refresh 34 https://govconceo.org/reports/2026-11-16-g
+ sa-mas-refresh-34.html\nStatus at last check (2026-12-24): upcoming. Not l
+ egal advice.
+URL:https://govconceo.org/deadlines.html
+CATEGORIES:FAR Overhaul
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
