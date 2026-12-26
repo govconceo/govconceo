@@ -5,8 +5,16 @@
     <link>https://govconceo.org/</link>
     <description>Reports for U.S. government contractors, sourced to official primary documents. Not legal advice.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://govconceo.org/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>White House Directs 90-Day Federal Procurement Review on White-Collar Offshoring</title>
+      <link>https://govconceo.org/reports/2026-12-25-white-collar-offshoring-procurement-memo.html</link>
+      <guid isPermaLink="true">https://govconceo.org/reports/2026-12-25-white-collar-offshoring-procurement-memo.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <category>FAR Overhaul</category>
+      <description>A December 24 Presidential Memorandum orders a 45-day Council of Economic Advisers assessment of white-collar offshoring (due February 7, 2027) and a 90-day Domestic Policy Council and OMB review (due March 24, 2027) of whether presidential authority under the Federal Property and Administrative Services Act of 1949 (40 U.S.C. 101 et seq.) can be used to discourage or prohibit offshoring by Federal contractors and subcontractors.</description>
+    </item>
     <item>
       <title>H.R. 1520 Signed: Ten Bills on a CR to March 19, Two Full-Year, New Defense Exceptions</title>
       <link>https://govconceo.org/reports/2026-12-14-hr-1520-stopgap-march-19-contractors.html</link>

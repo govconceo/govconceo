@@ -1,14 +1,14 @@
 {
   "title": "GovConCEO Federal Contractor Deadlines Tracker",
   "url": "deadlines.html",
-  "last_checked": "2026-12-24",
-  "as_of": "2026-12-24",
+  "last_checked": "2026-12-25",
+  "as_of": "2026-12-25",
   "counts": {
-    "total": 26,
-    "upcoming": 22,
-    "today": 1,
-    "passed": 3,
-    "page_label": "23 upcoming, 3 passed"
+    "total": 28,
+    "upcoming": 24,
+    "today": 0,
+    "passed": 4,
+    "page_label": "24 upcoming, 4 passed"
   },
   "status_rule": "passed = date before as_of; today = date equals as_of; upcoming = date after as_of. The page label counts today's entries as upcoming.",
   "items": [
@@ -97,7 +97,7 @@
       "anchor": "deadline-2026-12-24-federal-agencies-closed",
       "section": "Budget & Pipeline",
       "kind": "Agencies closed",
-      "status": "today",
+      "status": "passed",
       "what_to_do": "Expect most contracting offices to be closed. If a proposal, deliverable or response is due December 24, ask the contracting officer in writing whether the date stands.",
       "note": "Agency heads may keep some offices open and require some employees to report “for reasons of national security, defense, or other public need” (Sec. 2). The order does not mention solicitation or contract due dates.",
       "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/",
@@ -403,6 +403,32 @@
       "related_reports": []
     },
     {
+      "date": "2027-02-07",
+      "title": "CEA economic assessment of white-collar offshoring is due (45 days from Dec 24 memo)",
+      "shortLabel": "White-collar offshoring study due",
+      "anchor": "deadline-2027-02-07-white-collar-offshoring-study-due",
+      "section": "FAR Overhaul",
+      "kind": "Report due",
+      "status": "upcoming",
+      "what_to_do": "Watch whether the Council of Economic Advisers flags IT, engineering, accounting, or professional-services categories tied to your federal contracts ahead of the March 24 procurement review.",
+      "note": "Section 2 of the December 24 Presidential Memorandum directs the CEA Chairman, consulting with Commerce, Labor, and the Assistant to the President for Economic Policy, to assess white-collar offshoring through third-party contractors, foreign subsidiaries, or other arrangements within 45 days.",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "sources": [
+        {
+          "title": "The White House, Presidential Memorandum, “Protecting American Workers from the Corporate Offshoring of White-Collar Jobs”",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+          "date": "2026-12-24"
+        }
+      ],
+      "related_report_url": "reports/2026-12-25-white-collar-offshoring-procurement-memo.html",
+      "related_reports": [
+        {
+          "title": "White House Directs 90-Day Federal Procurement Review on White-Collar Offshoring",
+          "url": "reports/2026-12-25-white-collar-offshoring-procurement-memo.html"
+        }
+      ]
+    },
+    {
       "date": "2027-02-08",
       "title": "DoD profit-policy request for information: comments due",
       "shortLabel": "DoD profit-policy comments due",
@@ -627,6 +653,32 @@
         {
           "title": "Post-Quantum Deadlines Are Set",
           "url": "reports/2026-10-29-post-quantum-2030-readiness.html"
+        }
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "title": "Domestic Policy Council federal procurement offshoring review and EO recommendations due (90 days)",
+      "shortLabel": "Procurement offshoring review due",
+      "anchor": "deadline-2027-03-24-procurement-offshoring-review-due",
+      "section": "FAR Overhaul",
+      "kind": "Review due",
+      "status": "upcoming",
+      "what_to_do": "Inventory offshore direct and indirect labor (including foreign subsidiaries and sub-tier vendors) supporting federal contracts before March 24, and watch for a follow-on Executive Order or FAR rulemaking.",
+      "note": "Section 3 directs the Assistant to the President for Domestic Policy, consulting with OMB and CEA, to assess offshoring’s effect on the economy and efficiency of Federal procurement and the extent to which 40 U.S.C. 101 et seq. (FPASA) may be exercised to discourage or prohibit offshoring by Federal contractors and subcontractors, including recommending an Executive Order.",
+      "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+      "sources": [
+        {
+          "title": "The White House, Presidential Memorandum, “Protecting American Workers from the Corporate Offshoring of White-Collar Jobs”",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+          "date": "2026-12-24"
+        }
+      ],
+      "related_report_url": "reports/2026-12-25-white-collar-offshoring-procurement-memo.html",
+      "related_reports": [
+        {
+          "title": "White House Directs 90-Day Federal Procurement Review on White-Collar Offshoring",
+          "url": "reports/2026-12-25-white-collar-offshoring-procurement-memo.html"
         }
       ]
     },
