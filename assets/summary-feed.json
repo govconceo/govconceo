@@ -1,6 +1,6 @@
 {
   "title": "GovCon CEO Baseline Briefing: Five Forces Shaping Federal Contracting",
-  "date": "2026-12-25",
+  "date": "2026-12-29",
   "status": "published",
   "disclaimer": "Not legal advice. Every claim is tied to a primary official source opened for this briefing. Secondary sources are not used as the basis of a fact.",
   "namingNote": "Official White House, OMB, and Department documents opened for this briefing use “Department of War” or “DOW” in addition to, or in place of, “Department of Defense.” This briefing uses “DoD/DoW.”",
@@ -600,7 +600,7 @@
           "headline": "DoD Removes WuXi AppTec From the Section 1260H List, Without Prejudice to Relisting",
           "date": "2026-11-12",
           "url": "reports/2026-11-12-wuxi-apptec-1260h-delisting.html",
-          "dek": "A Nov 10 Department of Defense notice removes WuXi AppTec Co., Ltd. from the Section 1260H list published June 10, 2026, in compliance with a preliminary injunction, without prejudice to relisting on additional or supplementary grounds. The opened official texts describe listing and delisting duties, not a general clearance to do business. Update, Dec 16: DoD has also delisted Novogene Co., Ltd., citing an August 18, 2026 appeals court decision in Hesai Technology v. Department of Defense.",
+          "dek": "A Nov 10 Department of Defense notice removes WuXi AppTec Co., Ltd. from the Section 1260H list published June 10, 2026, in compliance with a preliminary injunction, without prejudice to relisting on additional or supplementary grounds. The opened official texts describe listing and delisting duties, not a general clearance to do business. Update, Dec 16: DoD has also delisted Novogene Co., Ltd., citing an August 18, 2026 appeals court decision in Hesai Technology v. Department of Defense. Update, Dec 29: DoD also delisted ChangXin Memory Technologies, Inc. (CXMT) from the Section 1260H list.",
           "wordCount": 1498,
           "readingMinutes": 8,
           "takeaways": [
@@ -611,7 +611,7 @@
             "This notice does not authorize a general “can now do business” conclusion. The opened official texts describe listing, publication, delisting, and the injunction quoted above. They do not, in the pages opened for this report, set out a procurement clause, a contract prohibition, or a statement that contractors may now buy from or sell to the company."
           ],
           "category": "Entity Listing",
-          "updated": "2026-12-16",
+          "updated": "2026-12-29",
           "shortLabel": "DoD removes WuXi AppTec from 1260H, without prejudice"
         },
         {
@@ -739,8 +739,8 @@
   "deadlines": {
     "title": "GovConCEO Federal Contractor Deadlines Tracker",
     "url": "deadlines.html",
-    "last_checked": "2026-12-25",
-    "as_of": "2026-12-25",
+    "last_checked": "2026-12-29",
+    "as_of": "2026-12-29",
     "counts": {
       "total": 28,
       "upcoming": 24,
