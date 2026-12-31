@@ -1,6 +1,6 @@
 {
   "title": "GovCon CEO Baseline Briefing: Five Forces Shaping Federal Contracting",
-  "date": "2026-12-29",
+  "date": "2026-12-31",
   "status": "published",
   "disclaimer": "Not legal advice. Every claim is tied to a primary official source opened for this briefing. Secondary sources are not used as the basis of a fact.",
   "namingNote": "Official White House, OMB, and Department documents opened for this briefing use “Department of War” or “DOW” in addition to, or in place of, “Department of Defense.” This briefing uses “DoD/DoW.”",
@@ -739,14 +739,14 @@
   "deadlines": {
     "title": "GovConCEO Federal Contractor Deadlines Tracker",
     "url": "deadlines.html",
-    "last_checked": "2026-12-29",
-    "as_of": "2026-12-29",
+    "last_checked": "2026-12-31",
+    "as_of": "2026-12-31",
     "counts": {
-      "total": 28,
-      "upcoming": 24,
+      "total": 30,
+      "upcoming": 26,
       "today": 0,
       "passed": 4,
-      "page_label": "24 upcoming, 4 passed"
+      "page_label": "26 upcoming, 4 passed"
     },
     "status_rule": "passed = date before as_of; today = date equals as_of; upcoming = date after as_of. The page label counts today's entries as upcoming.",
     "items": [
@@ -883,6 +883,27 @@
             "url": "reports/2026-10-23-eo-14415-bom-mapping.html"
           }
         ]
+      },
+      {
+        "date": "2027-01-01",
+        "title": "Section 232 tariff of 15 percent on refined copper and copper alloys takes effect",
+        "shortLabel": "15% refined copper tariff starts",
+        "anchor": "deadline-2027-01-01-15-refined-copper-tariff-starts",
+        "section": "Supply Chain",
+        "kind": "Takes effect",
+        "status": "upcoming",
+        "what_to_do": "Check your suppliers’ exposure to the listed products, review economic price adjustment clauses in your contracts, and revisit pricing assumptions in pending proposals.",
+        "note": "Applies to the refined copper and copper alloys in the annex (HTSUS 9903.82.27: 7403.11.00, 7403.12.00, 7403.13.00, 7403.19.00, 7403.21.00, 7403.22.00, and 7403.29.01). It covers goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. Eastern on January 1, 2027, through 11:59 p.m. Eastern on December 31, 2027, unless reduced, modified, or terminated. The tariff is in addition to other duties unless stated otherwise. Covered products admitted to a foreign trade zone must be admitted as privileged foreign status, except those eligible for domestic status. Only limited manufacturing drawback is available. USTR and Commerce may negotiate with trading partners, and Commerce may later pause or modify the tariff prospectively for products of countries with a trade agreement concluded by January 1, 2028, through a Federal Register notice. Importers must provide CBP with smelt and cast country information once CBP implements that requirement. The proclamation builds on Proclamations 10962, 11021, and 11032. As of December 31, 2026, it had not been found in the Federal Register. Why it matters for contractors: The tariff may raise input costs for copper-intensive items such as wire, cable, and electronics.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "sources": [
+          {
+            "title": "White House proclamation, “Further Strengthening Actions Taken to Adjust Imports of Copper into the United States”",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "date": "2026-12-30"
+          }
+        ],
+        "related_report_url": null,
+        "related_reports": []
       },
       {
         "date": "2027-01-05",
@@ -1445,6 +1466,27 @@
             "url": "reports/2026-11-16-gsa-mas-refresh-34.html"
           }
         ]
+      },
+      {
+        "date": "2028-01-01",
+        "title": "Section 232 tariff on refined copper and copper alloys rises to 30 percent",
+        "shortLabel": "Refined copper tariff rises to 30%",
+        "anchor": "deadline-2028-01-01-refined-copper-tariff-rises-to-30",
+        "section": "Supply Chain",
+        "kind": "Takes effect",
+        "status": "upcoming",
+        "what_to_do": "Check economic price adjustment clauses in contracts that extend into 2028 and pricing assumptions in pending proposals for deliveries after this date.",
+        "note": "Replaces the 15 percent tariff for the same refined copper and copper alloy products listed in the annex (HTSUS 9903.82.27), for goods entered for consumption, or withdrawn from warehouse for consumption, on or after 12:01 a.m. Eastern. It remains in effect unless reduced, modified, or terminated, and is in addition to other duties unless stated otherwise. Watch for Federal Register notices from Commerce, which may prospectively pause or modify the tariff for products of countries with a trade agreement concluded by January 1, 2028. Why it matters for contractors: The higher rate may further raise input costs for copper-intensive items such as wire, cable, and electronics.",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "sources": [
+          {
+            "title": "White House proclamation, “Further Strengthening Actions Taken to Adjust Imports of Copper into the United States”",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "date": "2026-12-30"
+          }
+        ],
+        "related_report_url": null,
+        "related_reports": []
       }
     ]
   }
